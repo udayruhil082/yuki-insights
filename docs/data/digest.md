@@ -1,9 +1,12 @@
-# Yuki Insights weekly digest (21 Nov to 28 Nov 2026)
+# Yuki Insights weekly digest (22 Nov to 29 Nov 2026)
 
-**Mentions this week:** Nivea 16, Chemist at Play 12, Love Beauty and Planet 3, Pears 2, Category 1, Fiama 1, Mamaearth 1
+**Mentions this week:** Nivea 16, Chemist at Play 12, Love Beauty and Planet 3, Pears 2, Dove 1, Category 1, Fiama 1
 
 ## Fiama (1 items)
 - [Strawberry-smooth skin starts here! 🍓Try Fiama Papain Scrub with 13% Polishing Blend.💜 #FiamaByITc](https://www.youtube.com/watch?v=k4ht4xTh94s) (YouTube)
+
+## Dove (1 items)
+- [Search - Dove-India](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fTW5MNzdzR3dNb1Bia3Z4eFB6ZlV2RGNEMWR0QTltNGplSTFkSE5zcUlpVVZ5c21US3R2Y08xWlBPMGEyem1zeg?oc=5) (Dove-India)
 
 ## Nivea (16 items)
 - [NIVEA Soft Gel | Hyaluron and Niacinamide Serum in Gel |Malayalam 10s](https://www.youtube.com/watch?v=mYhodANQw88) (YouTube)
@@ -29,8 +32,5 @@
 - [Texture satisfying? Wait till you see this hair mask! | Save the Wave💚](https://www.youtube.com/watch?v=4VaUW6rs7BE) (YouTube) `Sustainability`
 - [Ever wondered how your hair care is made? Factory BTS 🏭💚](https://www.youtube.com/watch?v=TJYdf3leSSM) (YouTube) `Sustainability`
 - [Tag the friend who needs this wave-saving hair routine💚](https://www.youtube.com/watch?v=yccPNqMExVQ) (YouTube) `Sustainability`
-
-## Mamaearth (1 items)
-- [From 2 am worry of a mother to a Rs 1,000 crore skincare empire: How Mamaearth was built](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQN0tpd2JYdU01TmtyejU1SVJfREpjbUZsb0Z6LXJwNTZQS3hvQV83SmVwaXZGSEpIaWZMeG1RVU5YNGY0Q0JSbThPZk9iVHJjdGx5TE9NZElYNEhZWE1XdmxDdXQ0M05WSl96SVUydzBhSTRPX3pGdC1MR0xneGFaYjNMY1o0LVRLdUhCYjUxMkRkNEUtZnE4WGc4akRsSkZVdkZNTTg0YlpYZXpKNlpRQUpFaWxPamI2TlVlNnh6TlFmOFhDYlhIZnJ5RGd0Szh20gHWAUFVX3lxTE9mQVp1YlRpd2dVS1NLRVRrMUxXOUVjSkxoMHFwQUMxSWtvMkJydl9xdEZSVW05SF9uT0VSZVdhOEtad1g2ZVNucENMQUdSb0tmT1RlQ3A2SzlYdWJMU2ktZjgwaWliMkg5aS02WndiOFZsdnE4V09mbTl1QlBGMlNDRUtZWmhLcFJsUlc2WFRJblg4SjlZVmYtNEhRR1o2cElfNjRTZHh5TWpvLU5yZFB1RUxib1dZa28tc3pRdndYZTNsRjBfWDIwU2dsZjQxYlBTdmdjS1E?oc=5) (Organiser) `Pricing & Promo`
 
 Open the dashboard for everything, and add your 'what Fiama should do' notes there.
