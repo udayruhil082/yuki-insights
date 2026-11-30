@@ -1,14 +1,16 @@
-# Yuki Insights weekly digest (22 Nov to 29 Nov 2026)
+# Yuki Insights weekly digest (23 Nov to 30 Nov 2026)
 
-**Mentions this week:** Nivea 16, Chemist at Play 12, Love Beauty and Planet 3, Pears 2, Dove 1, Category 1, Fiama 1
+**Mentions this week:** Nivea 15, Chemist at Play 12, Fiama 3, Love Beauty and Planet 3, Pears 2, Dove 1, Lux 1, Category 1
 
-## Fiama (1 items)
+## Fiama (3 items)
+- [Refresh your skin with Fiama De-Tan Bodywash for brighter, smoother, radiant skin! 💜✨](https://www.youtube.com/watch?v=1ztt1TZxXA8) (YouTube)
+- [Glow up for the festivities! ✨Get brighter, smoother-looking skin with Fiama Brightening Bodywash.🫧](https://www.youtube.com/watch?v=uTCYiG_0xPg) (YouTube)
 - [Strawberry-smooth skin starts here! 🍓Try Fiama Papain Scrub with 13% Polishing Blend.💜 #FiamaByITc](https://www.youtube.com/watch?v=k4ht4xTh94s) (YouTube)
 
 ## Dove (1 items)
 - [Search - Dove-India](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fTW5MNzdzR3dNb1Bia3Z4eFB6ZlV2RGNEMWR0QTltNGplSTFkSE5zcUlpVVZ5c21US3R2Y08xWlBPMGEyem1zeg?oc=5) (Dove-India)
 
-## Nivea (16 items)
+## Nivea (15 items)
 - [NIVEA Soft Gel | Hyaluron and Niacinamide Serum in Gel |Malayalam 10s](https://www.youtube.com/watch?v=mYhodANQw88) (YouTube)
 - [NIVEA Soft Gel | Hyaluron and Niacinamide Serum in Gel |Malayalam 15s](https://www.youtube.com/watch?v=73v85yxrD3I) (YouTube)
 - [NIVEA Soft Gel | Hyaluron and Niacinamide Serum in Gel |Malayalam 20s](https://www.youtube.com/watch?v=1yBKdP0_8RI) (YouTube)
@@ -32,5 +34,8 @@
 - [Texture satisfying? Wait till you see this hair mask! | Save the Wave💚](https://www.youtube.com/watch?v=4VaUW6rs7BE) (YouTube) `Sustainability`
 - [Ever wondered how your hair care is made? Factory BTS 🏭💚](https://www.youtube.com/watch?v=TJYdf3leSSM) (YouTube) `Sustainability`
 - [Tag the friend who needs this wave-saving hair routine💚](https://www.youtube.com/watch?v=yccPNqMExVQ) (YouTube) `Sustainability`
+
+## Lux (1 items, 1 big moves)
+- [Coupang's R.LUX Taps Allday Project as New Brand Ambassador](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXZkZk0wN2w3TDQ0WG15Qlo4UXZJUEVmakFRb18xNC1MSDlqYWt5dU5RZUZ3ZGtJbFAzYWR2a1VRRGFYdGRpNk5CRnAzSXNqaHZsdzNKS1lCSE1LQjJhb3YxVzVXeHhFWWlYNWE1R1FuX1JHUmdmZGY2Y1lFeHhTSnkwVjhIWDRIcDQwS2hZOVphbnc2ZjVRMDdCaDV5SHJSR0E?oc=5) (Seoul Economic Daily) `Celebrity`
 
 Open the dashboard for everything, and add your 'what Fiama should do' notes there.

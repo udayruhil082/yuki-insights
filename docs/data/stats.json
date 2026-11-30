@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:50:32.496414+00:00",
+ "updated": "2026-11-30T12:05:55.564931+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -132,7 +132,6 @@
   }
  ],
  "weeks": [
-  "2026-09-07",
   "2026-09-14",
   "2026-09-21",
   "2026-09-28",
@@ -143,22 +142,10 @@
   "2026-11-02",
   "2026-11-09",
   "2026-11-16",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-30"
  ],
  "share_of_voice": {
-  "2026-09-07": {
-   "Fiama": 0,
-   "Dove": 0,
-   "Nivea": 0,
-   "Pears": 0,
-   "Palmolive": 0,
-   "Chemist at Play": 0,
-   "Love Beauty and Planet": 0,
-   "Lux": 2,
-   "Santoor": 0,
-   "Mamaearth": 2,
-   "Ghar Soaps": 0
-  },
   "2026-09-14": {
    "Fiama": 0,
    "Dove": 0,
@@ -279,7 +266,7 @@
   "2026-11-16": {
    "Fiama": 2,
    "Dove": 1,
-   "Nivea": 5,
+   "Nivea": 6,
    "Pears": 2,
    "Palmolive": 0,
    "Chemist at Play": 16,
@@ -290,13 +277,26 @@
    "Ghar Soaps": 5
   },
   "2026-11-23": {
-   "Fiama": 1,
+   "Fiama": 2,
    "Dove": 1,
    "Nivea": 15,
    "Pears": 2,
    "Palmolive": 0,
    "Chemist at Play": 12,
    "Love Beauty and Planet": 3,
+   "Lux": 1,
+   "Santoor": 0,
+   "Mamaearth": 0,
+   "Ghar Soaps": 0
+  },
+  "2026-11-30": {
+   "Fiama": 1,
+   "Dove": 0,
+   "Nivea": 0,
+   "Pears": 0,
+   "Palmolive": 0,
+   "Chemist at Play": 0,
+   "Love Beauty and Planet": 0,
    "Lux": 0,
    "Santoor": 0,
    "Mamaearth": 0,
@@ -324,14 +324,14 @@
    "Influencer": 1
   },
   "Lux": {
+   "Celebrity": 1,
    "Campaign": 2
   },
   "Santoor": {},
   "Mamaearth": {
    "Pricing & Promo": 2,
    "Product": 1,
-   "Campaign": 2,
-   "Partnership": 1
+   "Campaign": 1
   },
   "Ghar Soaps": {}
  },
@@ -361,7 +361,7 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 29
+   "found": 26
   },
   {
    "source": "Official: Fiama",
@@ -382,7 +382,7 @@
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 52
+   "found": 48
   },
   {
    "source": "Official: Dove",
@@ -398,17 +398,17 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 3
+   "found": 8
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 52
+   "found": 53
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 12
+   "found": 10
   },
   {
    "source": "YouTube: Nivea",
@@ -419,12 +419,12 @@
   {
    "source": "News: Pears",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 8
+   "found": 11
   },
   {
    "source": "Official: Pears",
@@ -444,8 +444,8 @@
   },
   {
    "source": "Trade press: Palmolive",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Official: Palmolive",
@@ -503,12 +503,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 39
+   "found": 28
   },
   {
    "source": "Official: Lux",
@@ -545,7 +545,7 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 3
+   "found": 14
   },
   {
    "source": "Trade press: Mamaearth",
@@ -554,8 +554,8 @@
   },
   {
    "source": "Official: Mamaearth",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "YouTube: Mamaearth",
@@ -587,7 +587,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 20
+   "found": 17
   },
   {
    "source": "Logged posts",
