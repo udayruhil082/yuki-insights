@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:47:02.637395+00:00",
+ "updated": "2026-12-03T00:55:19.669248+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,7 +291,7 @@
   },
   "2026-11-30": {
    "Fiama": 1,
-   "Dove": 6,
+   "Dove": 8,
    "Nivea": 0,
    "Pears": 1,
    "Palmolive": 0,
@@ -306,7 +306,7 @@
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Campaign": 3,
+   "Campaign": 4,
    "Influencer": 1,
    "Purpose": 1
   },
@@ -381,12 +381,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 8
+   "found": 10
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 49
+   "found": 52
   },
   {
    "source": "Official: Dove",
@@ -407,12 +407,12 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 86
+   "found": 85
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "source": "YouTube: Nivea",
@@ -428,7 +428,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 12
+   "found": 10
   },
   {
    "source": "Official: Pears",
@@ -449,7 +449,7 @@
   {
    "source": "Trade press: Palmolive",
    "ok": true,
-   "found": 4
+   "found": 6
   },
   {
    "source": "Official: Palmolive",
@@ -475,7 +475,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 6
+   "found": 9
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -507,12 +507,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 27
+   "found": 47
   },
   {
    "source": "Official: Lux",
@@ -533,7 +533,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 49
+   "found": 50
   },
   {
    "source": "Official: Santoor",
@@ -549,7 +549,7 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 4
+   "found": 13
   },
   {
    "source": "Trade press: Mamaearth",
@@ -559,7 +559,7 @@
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 3
+   "found": 4
   },
   {
    "source": "YouTube: Mamaearth",
@@ -591,7 +591,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 18
+   "found": 16
   },
   {
    "source": "Logged posts",
