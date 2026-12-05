@@ -1,31 +1,34 @@
-# Yuki Insights weekly digest (27 Nov to 04 Dec 2026)
+# Yuki Insights weekly digest (28 Nov to 05 Dec 2026)
 
-**Mentions this week:** Dove 15, Category 4, Fiama 4, Pears 3, Ghar Soaps 3, Lux 1, Love Beauty and Planet 1
+**Mentions this week:** Dove 19, Category 4, Pears 4, Fiama 3, Ghar Soaps 3, Chemist at Play 1, Mamaearth 1, Lux 1
 
-## Fiama (4 items)
+## Fiama (3 items)
 - [Wedding-ready skin starts with Fiama! Brighter, smoother skin for every celebration. 💜 #FiamaByITC](https://www.youtube.com/watch?v=m4v330tmV3A) (YouTube)
 - [Refresh your skin with Fiama De-Tan Bodywash for brighter, smoother, radiant skin! 💜✨](https://www.youtube.com/watch?v=1ztt1TZxXA8) (YouTube)
 - [Glow up for the festivities! ✨Get brighter, smoother-looking skin with Fiama Brightening Bodywash.🫧](https://www.youtube.com/watch?v=uTCYiG_0xPg) (YouTube)
-- [Strawberry-smooth skin starts here! 🍓Try Fiama Papain Scrub with 13% Polishing Blend.💜 #FiamaByITc](https://www.youtube.com/watch?v=k4ht4xTh94s) (YouTube)
 
-## Dove (15 items, 5 big moves)
+## Dove (19 items, 8 big moves)
+- [Dove and Reebok Launch ‘Crack The Code’ Campaign to Promote Self-Expression Through Dance and Fashion](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNEZmV5T2VlWGExTnphSkNuc1R5NlFSTkp4Z0xtYld5MGUwVUwxeDNUdkptQV96U29wWk9zQTdDRERIekRRY3pVU3llZFFNb3JhS3BxZ1JNcWhPcmNocXlJYVMyOXZUazlCamtMZUktNl81cGZzZ25Db0cxdjVzQ0ZIektWMHlkMk12aWEzYlktSTEzelBGN0JuYnBObWFXLTduVUtTaGI2TXZjSzlOMkdnNnM4U3Y3ZUNONlpQTjl6NkZLX0gw?oc=5) (MediaNews4U) `Campaign`
+- [Not us replaying this crème-to-foam moment on loop🤌🏻](https://www.youtube.com/watch?v=l7lAdmNYP9Q) (YouTube) `Partnership`
 - [Most face washes let their actives go down the sink but Dove delivers them to your skin✨](https://www.youtube.com/watch?v=zV5raqMVwXQ) (YouTube) `Partnership`
+- [Dove and Reebok launch ‘Crack Your Code’, turning dance and fashion into mediums of self-expression for Reborn Stronger 2.0](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWTZZVzN0THVJUTZWNFZCUTlvTnVUd0hKYXROQlN6Ti1VWC00MWh6OUdOU2pDN3U1UDk1S1dPRkhxLVFDeFBKM29fYlNFVjFTZjR4LTZBejFRSi14TGxyc3c1NHlVZndnbWwtU01pYjQ0NzdRV2RSOWF3RzZicmRDZEkxcV9rNGdMVzRCQ1B3UkJ0bXV5cjNzbjR4dEFyc0FRSXI3V0Jkc0N0TFZxS0dsaXQ3eWpsODlQTWtKbHh5eGNBN18xYm5IWHFPOWk4VGVYbDlfLUxDQmxhNUpvcXpWSjMtcWNSRUE?oc=5) (India Education Diary) `Launch`
 - [Dove and Reebok launch ‘Crack Your Code’ campaign for Reborn Stronger 2.0](https://news.google.com/rss/articles/CBMi7AFBVV95cUxORk1pcTU1Z3REZ1hYcUhuY2JzaHdrYjlNV2hjc1ZfaFk3NF9JcFdMd2k4SnNPZ0lkWmpaSGNlU3E3elBoNUZDMWJoRkxqU0xQRWYzeVIxdGxOTUtMM09sTS01N21BdGR2d2VmcENhenJDNV90WUljMlEtSHZxcngwNUdZWS1DcWRtaUdRb0NwbkFuZG5qUVdQeDlXbTlyelJLTEJFVUFrYkhHdkJ1cXgyWGdILVRoSFBRSVZtREJzcFhjdXJlYngxcjFkaktpSHJpZWwxVHpPYUVMWndGb3dqanhpZlBSNzJ1YjZtVtIB8gFBVV95cUxNUlZWR3ZSNlg1VTB3dHpCMXJjZlozaWpSb1pZTjd0MlBNdndnWmlTUHBONVpqbjVRNzd1cUNINVd0cWxHWHFkOEd2cFRQNUd2aUc2YlF3dDRJVGVkX2dRWHJHdFNXTnFiTDlKVzhScTdJekQyYjhHN0ZFeU1oZEY4U2ZtdHVmSnl6bEwzaFhsNlBHRXZZTmFZQlhrMTZqOEVUdDBkR05HTDlCT2ljckhNZV8xN0pkNkxPZS1UTElpZld6NzNnZ21OMGlUYkNIMjhjYW5HcDJTVFd3S0Q5NWRSWWxXNHJmVzllUWJFVWw0bHF2Zw?oc=5) (ET BrandEquity) `Campaign`
 - [Dove and Reebok collaborate on ‘Reborn in My Kicks’ campaign](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0NLa29RcXJYYklyeE9qNUpQVmtaZlMtWDVRMy1YTlQzTmhtN2NFZC1GbFh3Y0xEU1lKYzNTRUNyanBzR05TZkFlWklBU094Q21jRGdCdHpieGNyTENzNmFubW54RDFfOHVjdGhIX0wwZ0NHdU80RFprVWdwSkVTSi1IZGZIOHl4NHJjU0w2UTg0VGdnLUtvYkhFLXBWTXVBWGpheFZOUS1kcFo1cV81U3pMVTQ?oc=5) (IMPACT Magazine) `Campaign, Influencer`
-- [Dove and Reebok tap Nancy Tyagi and The Vixens Crew for ‘Crack Your Code’ campaign](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmlsSVRRMWVLblQ0VHh1VWJMSVZTZHgwTzBLUnFrZE5sNnkwQjR3Xy1QRi01b0FCV3Q2WFVtOWFaMmJyMm8xdE9ReDdXVWxNU1VJZm94blRfanZsQmZTN2tuWjE0Vm4tOS1xSEVORlB0TVExc0NpeGpUT1ZqdnhJNmR6ZGpoSzc1cW5FbzQ4MUgxRC1QQVc3X2doQlI5cUF4UHdFUEp0R0o2akMyVnV2RFduM2MzYTJDYmttVTU3eWRVZ9IBwgFBVV95cUxPZmlsSVRRMWVLblQ0VHh1VWJMSVZTZHgwTzBLUnFrZE5sNnkwQjR3Xy1QRi01b0FCV3Q2WFVtOWFaMmJyMm8xdE9ReDdXVWxNU1VJZm94blRfanZsQmZTN2tuWjE0Vm4tOS1xSEVORlB0TVExc0NpeGpUT1ZqdnhJNmR6ZGpoSzc1cW5FbzQ4MUgxRC1QQVc3X2doQlI5cUF4UHdFUEp0R0o2akMyVnV2RFduM2MzYTJDYmttVTU3eWRVZw?oc=5) (Buzzincontent) `Campaign`
-- [Dove & Reebok roll out ‘Crack Your Code’ campaign](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfT2RWUGZ3dHNMY0l3SmNZYTlvN21iT25ib2Fjc2hoeGhZakQzelNtTzlDenA2dUZ5X3JXZVdoUlZtWWJmbmFnTjFoY1NDb3ota3lEbXV6dzZfMzhmRUZnLUw0X1R1ZjVvOHhKekVxTHdscFVvdE1ybGM5MVZUY2t1UVdaeUx4d2pjQ0FQZDhJa2RPWFcwYw?oc=5) (afaqs!) `Campaign`
-- [Three cleansers. One mission: get the actives to your skin!!​ 🙌🏻](https://www.youtube.com/watch?v=kaFpVcBeQxk) (YouTube)
 
-## Pears (3 items)
+## Pears (4 items)
+- [USA Pears Marks World Pear Day With Global Sampling](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdNTm5aRFJ5bW5sOEJGMXQyZzVKZmhuclhqVi05aGQ5Q25nNl93TWM1RkJadW1iWnpEc0ozcUZ3a2pYU2ZrWlR4ekVuSTktR0xWUWc3SUZmSkY0ekVQS1VDcmhMSEJ5enkwWm1aOE44M3ZtSUtjUHQxT1lCZkVyLVZEUWJ6cWM?oc=5) (Wisevoter)
 - [USA Pears celebrates World Pear Day with global sampling push](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWWZUWFNxMTFUc1B0Qjh5djVNbk1LMHM3NndpWHVTXzdmNFFQRVA5R0N0NVpBNEZJNklSVUwwYWEyNjFEOHpSOG9JS3UzSkJ6bHdEOUFVbUpSNE51aXgwM1FzS2ViRFl6NnVaa0NIeGY5TWlZQnNhTnZqZkptWnlsMl9ral93a2tfSzNVQ1BuTEItWUs3Y09DWE51SlJsYWFXYS1KOG9OVURmZnYtX3RNVQ?oc=5) (Fruitnet)
 - [USA Pears Marks 10 Years of World Pear Day on Dec. 5](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcHhkbW5Za2JfMkRLRGpvSkhWQ1dxbllLSnBEaG13N3FfOUdGRjRpSDVuRUtQU2RNTE5hZGVPT0lCZmM4THoyOXdScFhZaUdmZTltQlNTaUwzelVPZndOUWdka1JlWDYzSlBmZUZzbkJJT2dTVDd6TXFROUlvWWxwOTFZdDdvS0VIRlI4?oc=5) (Morning Ag Clips)
 - [Pacific Northwest pears seeing brisk movement](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkFiRy0zNVQ1anhoSWFYejg3cUVnRmpDUU5vajJpSE5yNTdwMldFWGtqdXZiSFd5Z1hsNmJBN21aOUNUeVZtSk90bVY5cUlyVTEyeUQ4WGlIa2JEeFlGa3YxN0l3ZGpjQVNvQW9CWDVXeWNTa3JqdXRieU9JeDNKUTRPWjhiajNHcXlLWURxVFJKc2RFdEZhUXZhbkNIVFo2bU9aYUpR?oc=5) (FreshPlaza)
 
-## Love Beauty and Planet (1 items)
-- [Texture satisfying? Wait till you see this hair mask! | Save the Wave💚](https://www.youtube.com/watch?v=4VaUW6rs7BE) (YouTube) `Sustainability`
+## Chemist at Play (1 items)
+- [How to Add Chemist at Play Vitamin C Serum to Your Daily Skincare Routine](https://news.google.com/rss/articles/CBMickFVX3lxTE5TZVpYbWlWNHpXRTdOMVE3aFhfa3RUWUZ0NW9qTzRGRVdvSVAxT280Y09uTnRNQkF6d2JHTkJvajNQMWpNczlNSDM5aXozT2JRYzhkcmxyYkRXUzBkSnZTQ25FajctQkRiRGpEcWZ3ZnJmZw?oc=5) (Brand website)
 
 ## Lux (1 items, 1 big moves)
 - [Coupang's R.LUX Taps Allday Project as New Brand Ambassador](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXZkZk0wN2w3TDQ0WG15Qlo4UXZJUEVmakFRb18xNC1MSDlqYWt5dU5RZUZ3ZGtJbFAzYWR2a1VRRGFYdGRpNk5CRnAzSXNqaHZsdzNKS1lCSE1LQjJhb3YxVzVXeHhFWWlYNWE1R1FuX1JHUmdmZGY2Y1lFeHhTSnkwVjhIWDRIcDQwS2hZOVphbnc2ZjVRMDdCaDV5SHJSR0E?oc=5) (Seoul Economic Daily) `Celebrity`
+
+## Mamaearth (1 items)
+- [Winter Care - Mamaearth](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1hSRThSaDdLaXoxSWJaZGFCLTltemdGNTZVSDZCcVhSOUYtTGdZa1ZJTzI4MERMZzJkWmU4NkNaaHc5S3lWSm5SZFBsVE1DckoyUUEyWkxEUzBiTmlJdzJpY0FlbXVFeF8tNXkyeXFmMkVRbXlkZTYtb3JnV25OQWgzZHh4dzg?oc=5) (Mamaearth)
 
 ## Ghar Soaps (3 items, 1 big moves)
 - [Sunanda Sharma’s Skincare Pick | Ghar Soaps Magic Face Wash](https://www.youtube.com/watch?v=YphPErL64Tc) (YouTube) `Partnership, Purpose`
