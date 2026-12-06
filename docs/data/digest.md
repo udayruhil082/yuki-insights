@@ -1,13 +1,13 @@
-# Yuki Insights weekly digest (28 Nov to 05 Dec 2026)
+# Yuki Insights weekly digest (29 Nov to 06 Dec 2026)
 
-**Mentions this week:** Dove 19, Category 4, Pears 4, Fiama 3, Ghar Soaps 3, Chemist at Play 1, Mamaearth 1, Lux 1
+**Mentions this week:** Dove 21, Category 5, Pears 4, Mamaearth 3, Fiama 3, Ghar Soaps 3, Chemist at Play 1
 
 ## Fiama (3 items)
 - [Wedding-ready skin starts with Fiama! Brighter, smoother skin for every celebration. 💜 #FiamaByITC](https://www.youtube.com/watch?v=m4v330tmV3A) (YouTube)
 - [Refresh your skin with Fiama De-Tan Bodywash for brighter, smoother, radiant skin! 💜✨](https://www.youtube.com/watch?v=1ztt1TZxXA8) (YouTube)
 - [Glow up for the festivities! ✨Get brighter, smoother-looking skin with Fiama Brightening Bodywash.🫧](https://www.youtube.com/watch?v=uTCYiG_0xPg) (YouTube)
 
-## Dove (19 items, 8 big moves)
+## Dove (21 items, 8 big moves)
 - [Dove and Reebok Launch ‘Crack The Code’ Campaign to Promote Self-Expression Through Dance and Fashion](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNEZmV5T2VlWGExTnphSkNuc1R5NlFSTkp4Z0xtYld5MGUwVUwxeDNUdkptQV96U29wWk9zQTdDRERIekRRY3pVU3llZFFNb3JhS3BxZ1JNcWhPcmNocXlJYVMyOXZUazlCamtMZUktNl81cGZzZ25Db0cxdjVzQ0ZIektWMHlkMk12aWEzYlktSTEzelBGN0JuYnBObWFXLTduVUtTaGI2TXZjSzlOMkdnNnM4U3Y3ZUNONlpQTjl6NkZLX0gw?oc=5) (MediaNews4U) `Campaign`
 - [Not us replaying this crème-to-foam moment on loop🤌🏻](https://www.youtube.com/watch?v=l7lAdmNYP9Q) (YouTube) `Partnership`
 - [Most face washes let their actives go down the sink but Dove delivers them to your skin✨](https://www.youtube.com/watch?v=zV5raqMVwXQ) (YouTube) `Partnership`
@@ -24,10 +24,9 @@
 ## Chemist at Play (1 items)
 - [How to Add Chemist at Play Vitamin C Serum to Your Daily Skincare Routine](https://news.google.com/rss/articles/CBMickFVX3lxTE5TZVpYbWlWNHpXRTdOMVE3aFhfa3RUWUZ0NW9qTzRGRVdvSVAxT280Y09uTnRNQkF6d2JHTkJvajNQMWpNczlNSDM5aXozT2JRYzhkcmxyYkRXUzBkSnZTQ25FajctQkRiRGpEcWZ3ZnJmZw?oc=5) (Brand website)
 
-## Lux (1 items, 1 big moves)
-- [Coupang's R.LUX Taps Allday Project as New Brand Ambassador](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXZkZk0wN2w3TDQ0WG15Qlo4UXZJUEVmakFRb18xNC1MSDlqYWt5dU5RZUZ3ZGtJbFAzYWR2a1VRRGFYdGRpNk5CRnAzSXNqaHZsdzNKS1lCSE1LQjJhb3YxVzVXeHhFWWlYNWE1R1FuX1JHUmdmZGY2Y1lFeHhTSnkwVjhIWDRIcDQwS2hZOVphbnc2ZjVRMDdCaDV5SHJSR0E?oc=5) (Seoul Economic Daily) `Celebrity`
-
-## Mamaearth (1 items)
+## Mamaearth (3 items)
+- [Best seller - Mamaearth](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXhqdFloZ2p0bG5xY21GS3lCVkVmQXRWN0E1TkpfaEJzMllFaWpLemVSaXM2eWVJSGw5bWdFNnNFVFhiWWxfdGVzN29NWmYwVGh0NXU4TU9jNVp2NlhNSkNlODg1TVZ1ajM2Y2p3ZjNRRVlQdHdlVlNwOFVwU3ZtTGc5N0twams?oc=5) (Mamaearth)
+- [Hair Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTR3OXZPdlJZZUNMdzNDQklnWWFjSDlrVkRwaURIVXFmNG5ab19QTVJnTU00bE5tNFJ6X1ROQzh5QmJFdTV1UU8xNWl1dFVSUkoyNVZKREZ5MzN0SDRxTUg1N29qaEgwa3FpQmFmcy1RcE9jcjB6WkVtdi1id09Xdk9MR2k?oc=5) (Mamaearth)
 - [Winter Care - Mamaearth](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1hSRThSaDdLaXoxSWJaZGFCLTltemdGNTZVSDZCcVhSOUYtTGdZa1ZJTzI4MERMZzJkWmU4NkNaaHc5S3lWSm5SZFBsVE1DckoyUUEyWkxEUzBiTmlJdzJpY0FlbXVFeF8tNXkyeXFmMkVRbXlkZTYtb3JnV25OQWgzZHh4dzg?oc=5) (Mamaearth)
 
 ## Ghar Soaps (3 items, 1 big moves)
