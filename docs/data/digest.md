@@ -1,13 +1,11 @@
-# Yuki Insights weekly digest (29 Nov to 06 Dec 2026)
+# Yuki Insights weekly digest (30 Nov to 07 Dec 2026)
 
-**Mentions this week:** Dove 21, Category 5, Pears 4, Mamaearth 3, Fiama 3, Ghar Soaps 3, Chemist at Play 1
+**Mentions this week:** Dove 22, Category 7, Mamaearth 6, Pears 4, Ghar Soaps 3, Chemist at Play 1, Fiama 1
 
-## Fiama (3 items)
+## Fiama (1 items)
 - [Wedding-ready skin starts with Fiama! Brighter, smoother skin for every celebration. 💜 #FiamaByITC](https://www.youtube.com/watch?v=m4v330tmV3A) (YouTube)
-- [Refresh your skin with Fiama De-Tan Bodywash for brighter, smoother, radiant skin! 💜✨](https://www.youtube.com/watch?v=1ztt1TZxXA8) (YouTube)
-- [Glow up for the festivities! ✨Get brighter, smoother-looking skin with Fiama Brightening Bodywash.🫧](https://www.youtube.com/watch?v=uTCYiG_0xPg) (YouTube)
 
-## Dove (21 items, 8 big moves)
+## Dove (22 items, 8 big moves)
 - [Dove and Reebok Launch ‘Crack The Code’ Campaign to Promote Self-Expression Through Dance and Fashion](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNEZmV5T2VlWGExTnphSkNuc1R5NlFSTkp4Z0xtYld5MGUwVUwxeDNUdkptQV96U29wWk9zQTdDRERIekRRY3pVU3llZFFNb3JhS3BxZ1JNcWhPcmNocXlJYVMyOXZUazlCamtMZUktNl81cGZzZ25Db0cxdjVzQ0ZIektWMHlkMk12aWEzYlktSTEzelBGN0JuYnBObWFXLTduVUtTaGI2TXZjSzlOMkdnNnM4U3Y3ZUNONlpQTjl6NkZLX0gw?oc=5) (MediaNews4U) `Campaign`
 - [Not us replaying this crème-to-foam moment on loop🤌🏻](https://www.youtube.com/watch?v=l7lAdmNYP9Q) (YouTube) `Partnership`
 - [Most face washes let their actives go down the sink but Dove delivers them to your skin✨](https://www.youtube.com/watch?v=zV5raqMVwXQ) (YouTube) `Partnership`
@@ -24,7 +22,10 @@
 ## Chemist at Play (1 items)
 - [How to Add Chemist at Play Vitamin C Serum to Your Daily Skincare Routine](https://news.google.com/rss/articles/CBMickFVX3lxTE5TZVpYbWlWNHpXRTdOMVE3aFhfa3RUWUZ0NW9qTzRGRVdvSVAxT280Y09uTnRNQkF6d2JHTkJvajNQMWpNczlNSDM5aXozT2JRYzhkcmxyYkRXUzBkSnZTQ25FajctQkRiRGpEcWZ3ZnJmZw?oc=5) (Brand website)
 
-## Mamaearth (3 items)
+## Mamaearth (6 items, 2 big moves)
+- [New product listed: Rice Dewy Bright Serum Soap with Rice Water & Niacinamide - 100 g (Pack of 3)](https://mamaearth.in/products/rice-dewy-bright-serum-soap-with-rice-water-niacinamide-100-g-pack-of-3) (Brand store) `Launch, Product`
+- [New product listed: Ubtan Detan Serum Soap with Turmeric and Kojic Acid - 100g (Pack of 3)](https://mamaearth.in/products/ubtan-detan-serum-soap-with-turmeric-and-kojic-acid-100g-pack-of-3) (Brand store) `Launch, Product`
+- [Baby Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0VHdnNYUWtKMUNrUXZlWG1WLS1GQnFGZDZFRlBuUDBIemVZZG9BelRmdzJZWUZsSFJpcDlrMERSVTRxVVd2SHVjOF9TbURGc3NFSThraExUX0l2Vnc3TEVwMENGblJmOUFPcmVDc1QzYnZnQ1lMUl9nMUVMZXFULWFKUUM?oc=5) (Mamaearth)
 - [Best seller - Mamaearth](https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXhqdFloZ2p0bG5xY21GS3lCVkVmQXRWN0E1TkpfaEJzMllFaWpLemVSaXM2eWVJSGw5bWdFNnNFVFhiWWxfdGVzN29NWmYwVGh0NXU4TU9jNVp2NlhNSkNlODg1TVZ1ajM2Y2p3ZjNRRVlQdHdlVlNwOFVwU3ZtTGc5N0twams?oc=5) (Mamaearth)
 - [Hair Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTR3OXZPdlJZZUNMdzNDQklnWWFjSDlrVkRwaURIVXFmNG5ab19QTVJnTU00bE5tNFJ6X1ROQzh5QmJFdTV1UU8xNWl1dFVSUkoyNVZKREZ5MzN0SDRxTUg1N29qaEgwa3FpQmFmcy1RcE9jcjB6WkVtdi1id09Xdk9MR2k?oc=5) (Mamaearth)
 - [Winter Care - Mamaearth](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1hSRThSaDdLaXoxSWJaZGFCLTltemdGNTZVSDZCcVhSOUYtTGdZa1ZJTzI4MERMZzJkWmU4NkNaaHc5S3lWSm5SZFBsVE1DckoyUUEyWkxEUzBiTmlJdzJpY0FlbXVFeF8tNXkyeXFmMkVRbXlkZTYtb3JnV25OQWgzZHh4dzg?oc=5) (Mamaearth)
