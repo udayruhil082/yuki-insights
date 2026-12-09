@@ -1,17 +1,20 @@
-# Yuki Insights weekly digest (01 Dec to 08 Dec 2026)
+# Yuki Insights weekly digest (02 Dec to 09 Dec 2026)
 
-**Mentions this week:** Dove 17, Mamaearth 9, Category 6, Pears 3, Love Beauty and Planet 1, Chemist at Play 1, Fiama 1
+**Mentions this week:** Dove 18, Mamaearth 9, Category 6, Pears 3, Nivea 1, Ghar Soaps 1, Love Beauty and Planet 1, Chemist at Play 1, Fiama 1
 
 ## Fiama (1 items)
 - [Wedding-ready skin starts with Fiama! Brighter, smoother skin for every celebration. 💜 #FiamaByITC](https://www.youtube.com/watch?v=m4v330tmV3A) (YouTube)
 
-## Dove (17 items, 4 big moves)
+## Dove (18 items, 4 big moves)
 - [Dove and Reebok Launch ‘Crack The Code’ Campaign to Promote Self-Expression Through Dance and Fashion](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNEZmV5T2VlWGExTnphSkNuc1R5NlFSTkp4Z0xtYld5MGUwVUwxeDNUdkptQV96U29wWk9zQTdDRERIekRRY3pVU3llZFFNb3JhS3BxZ1JNcWhPcmNocXlJYVMyOXZUazlCamtMZUktNl81cGZzZ25Db0cxdjVzQ0ZIektWMHlkMk12aWEzYlktSTEzelBGN0JuYnBObWFXLTduVUtTaGI2TXZjSzlOMkdnNnM4U3Y3ZUNONlpQTjl6NkZLX0gw?oc=5) (MediaNews4U) `Campaign`
 - [Not us replaying this crème-to-foam moment on loop🤌🏻](https://www.youtube.com/watch?v=l7lAdmNYP9Q) (YouTube) `Partnership`
 - [Most face washes let their actives go down the sink but Dove delivers them to your skin✨](https://www.youtube.com/watch?v=zV5raqMVwXQ) (YouTube) `Partnership`
 - [Dove and Reebok launch ‘Crack Your Code’, turning dance and fashion into mediums of self-expression for Reborn Stronger 2.0](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWTZZVzN0THVJUTZWNFZCUTlvTnVUd0hKYXROQlN6Ti1VWC00MWh6OUdOU2pDN3U1UDk1S1dPRkhxLVFDeFBKM29fYlNFVjFTZjR4LTZBejFRSi14TGxyc3c1NHlVZndnbWwtU01pYjQ0NzdRV2RSOWF3RzZicmRDZEkxcV9rNGdMVzRCQ1B3UkJ0bXV5cjNzbjR4dEFyc0FRSXI3V0Jkc0N0TFZxS0dsaXQ3eWpsODlQTWtKbHh5eGNBN18xYm5IWHFPOWk4VGVYbDlfLUxDQmxhNUpvcXpWSjMtcWNSRUE?oc=5) (India Education Diary) `Launch`
-- [Straight Talk on Curls | Power Figures ft. Taapsee Pannu | Dove Curls Trailer](https://www.youtube.com/watch?v=-PYmS7DQ1F8) (YouTube) `Purpose`
-- [A little curl talk. A lot to untangle.](https://www.youtube.com/watch?v=NHBbIvGsCbg) (YouTube)
+- [Straight Talk on Curls | Power Figures ft. Taapsee Pannu | Dove Curls Episode 1](https://www.youtube.com/watch?v=QBC2jni8L40) (YouTube) `Purpose`
+- [Curly girl confessions are officially in session. Which one sounds like you? 👇​](https://www.youtube.com/watch?v=PihgSLpwr8M) (YouTube)
+
+## Nivea (1 items)
+- [Find Your NIVEA Favorites](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NHBtVDdpMkhwRHhuZXpJZVdhTThVNm9TUU1sOW8zNFhHV3k3bC0zYVJ6SWI5YVhySHlMWWxMOE1QeGo5UDlzSktuWHNOTTlrWERPNWJPcjUzUQ?oc=5) (NIVEA)
 
 ## Pears (3 items)
 - [USA Pears Marks World Pear Day With Global Sampling](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdNTm5aRFJ5bW5sOEJGMXQyZzVKZmhuclhqVi05aGQ5Q25nNl93TWM1RkJadW1iWnpEc0ozcUZ3a2pYU2ZrWlR4ekVuSTktR0xWUWc3SUZmSkY0ekVQS1VDcmhMSEJ5enkwWm1aOE44M3ZtSUtjUHQxT1lCZkVyLVZEUWJ6cWM?oc=5) (Wisevoter)
@@ -31,5 +34,8 @@
 - [Skin Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVRMVVhHQmRDcmVRZTVtc0FlcGU4TVd6OVMyUUlCZV8zNVFESG9QdF8yYU8tMEg2QS1SMEh6NjBqem5kRTJZMno1UzJJeTZvclZtZ2tWWFd6d0t3U2pIeHFZYzBxNGdCQVZCQUZpdlRiXzNpVV9ZLXVGWkJYZ0NmbWc4N1A?oc=5) (Mamaearth)
 - [Explore More - Mamaearth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHJSNTc5VFZUM183bExXaG1PLWlEWWZ6Z3VQYzJVZ1k4cG9SekhPeGdFWVdzWnptdFpGZExEX2R2VS16VlNGWUpMNHh0X3RsZTlEVkMxY0lhWU5relBUWGJKVUlUTjdUOUFiUktULXB1RzFNNjFpZE1ReTYzeWxaVTJMNVVnM1Yw?oc=5) (Mamaearth)
 - [Baby Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxQR0VHdnNYUWtKMUNrUXZlWG1WLS1GQnFGZDZFRlBuUDBIemVZZG9BelRmdzJZWUZsSFJpcDlrMERSVTRxVVd2SHVjOF9TbURGc3NFSThraExUX0l2Vnc3TEVwMENGblJmOUFPcmVDc1QzYnZnQ1lMUl9nMUVMZXFULWFKUUM?oc=5) (Mamaearth)
+
+## Ghar Soaps (1 items)
+- [Adah Sharma Recommends Ghar Soaps Magic Facewash ✨Horizontal Video  Final](https://www.youtube.com/watch?v=mzQF8wzgXsE) (YouTube)
 
 Open the dashboard for everything, and add your 'what Fiama should do' notes there.

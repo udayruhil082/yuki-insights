@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:35:25.551062+00:00",
+ "updated": "2026-12-09T15:19:03.607588+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -178,7 +178,7 @@
    "Nivea": 1,
    "Pears": 0,
    "Palmolive": 0,
-   "Chemist at Play": 0,
+   "Chemist at Play": 1,
    "Love Beauty and Planet": 0,
    "Lux": 0,
    "Santoor": 0,
@@ -291,8 +291,8 @@
   },
   "2026-12-07": {
    "Fiama": 0,
-   "Dove": 2,
-   "Nivea": 0,
+   "Dove": 4,
+   "Nivea": 1,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 0,
@@ -300,13 +300,13 @@
    "Lux": 0,
    "Santoor": 0,
    "Mamaearth": 5,
-   "Ghar Soaps": 0
+   "Ghar Soaps": 1
   }
  },
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Purpose": 2,
+   "Purpose": 3,
    "Campaign": 5,
    "Partnership": 2,
    "Launch": 1,
@@ -329,7 +329,7 @@
   },
   "Lux": {
    "Celebrity": 1,
-   "Campaign": 2
+   "Campaign": 1
   },
   "Santoor": {},
   "Mamaearth": {
@@ -373,7 +373,7 @@
   {
    "source": "Official: Fiama",
    "ok": true,
-   "found": 5
+   "found": 4
   },
   {
    "source": "YouTube: Fiama",
@@ -384,12 +384,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 6
+   "found": 5
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 59
+   "found": 49
   },
   {
    "source": "Official: Dove",
@@ -405,17 +405,17 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 7
+   "found": 6
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 86
+   "found": 92
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 9
+   "found": 11
   },
   {
    "source": "YouTube: Nivea",
@@ -478,7 +478,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 7
+   "found": 8
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -515,7 +515,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 49
+   "found": 45
   },
   {
    "source": "Official: Lux",
@@ -536,12 +536,12 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 52
+   "found": 47
   },
   {
    "source": "Official: Santoor",
    "ok": true,
-   "found": 1
+   "found": 3
   },
   {
    "source": "YouTube: Santoor",
@@ -552,17 +552,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 15
+   "found": 16
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 89
+   "found": 86
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 6
+   "found": 9
   },
   {
    "source": "YouTube: Mamaearth",
@@ -594,7 +594,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 27
+   "found": 26
   },
   {
    "source": "Logged posts",
