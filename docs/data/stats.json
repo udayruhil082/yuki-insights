@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:33:24.667102+00:00",
+ "updated": "2026-12-12T17:12:34.257201+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,7 +291,7 @@
   },
   "2026-12-07": {
    "Fiama": 1,
-   "Dove": 14,
+   "Dove": 18,
    "Nivea": 1,
    "Pears": 1,
    "Palmolive": 0,
@@ -306,7 +306,7 @@
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Campaign": 6,
+   "Campaign": 7,
    "Launch": 2,
    "Purpose": 3,
    "Partnership": 2,
@@ -372,7 +372,7 @@
   {
    "source": "Official: Fiama",
    "ok": true,
-   "found": 4
+   "found": 3
   },
   {
    "source": "YouTube: Fiama",
@@ -388,7 +388,7 @@
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 47
+   "found": 33
   },
   {
    "source": "Official: Dove",
@@ -409,7 +409,7 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 47
+   "found": 88
   },
   {
    "source": "Official: Nivea",
@@ -430,7 +430,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 9
+   "found": 10
   },
   {
    "source": "Official: Pears",
@@ -514,7 +514,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 45
+   "found": 30
   },
   {
    "source": "Official: Lux",
@@ -535,7 +535,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 19
+   "found": 48
   },
   {
    "source": "Official: Santoor",
@@ -551,17 +551,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 13
+   "found": 10
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 87
+   "found": 86
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 10
+   "found": 7
   },
   {
    "source": "YouTube: Mamaearth",
@@ -593,7 +593,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 26
+   "found": 25
   },
   {
    "source": "Logged posts",
@@ -602,28 +602,28 @@
   },
   {
    "source": "Products: Fiama",
-   "ok": true,
-   "found": 73
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Dove",
-   "ok": true,
-   "found": 26
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Chemist at Play",
-   "ok": true,
-   "found": 31
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Love Beauty and Planet",
    "ok": false,
-   "error": "no matching products found"
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Mamaearth",
-   "ok": true,
-   "found": 64
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   }
  ]
 }

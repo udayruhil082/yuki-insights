@@ -1,26 +1,23 @@
-# Yuki Insights weekly digest (04 Dec to 11 Dec 2026)
+# Yuki Insights weekly digest (05 Dec to 12 Dec 2026)
 
-**Mentions this week:** Dove 19, Mamaearth 10, Category 3, Love Beauty and Planet 2, Pears 1, Fiama 1, Nivea 1, Ghar Soaps 1, Chemist at Play 1
+**Mentions this week:** Dove 20, Mamaearth 10, Category 2, Love Beauty and Planet 2, Pears 1, Fiama 1, Nivea 1, Ghar Soaps 1
 
 ## Fiama (1 items)
 - [Blackcurrant & Bearberry for berry-boosted shine! Get smooth, moisturised skin with Fiama Shower Gel](https://www.youtube.com/watch?v=YrdYLLeqwWI) (YouTube)
 
-## Dove (19 items, 3 big moves)
+## Dove (20 items, 3 big moves)
+- [This week in ads: The campaigns putting ixigo, Titan, Dove and more in the spotlight](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVTEwNkdHT2hDdjNmSEh0cHF1NkpVOWJKeGFzd0pqU1l2V2VVTk5FMnF3ZDV4bTU0emkwZ0dxSzZEZjYzTjROY05Ycmp3Z0liYjdJM1ZEMDhwQzVpYXk2SQ?oc=5) (Adgully) `Campaign`
 - [Dove extends ‘Reclaim Your Curls’ campaign with Taapsee Pannu-led podcast](https://news.google.com/rss/articles/CBMingFBVV95cUxNU1YxSElVc1VVMGNiNkNtTklvemNkN1pIQXh3R3JjRkdoa2ZOZVFKcHZZSEk2VWR4cEtPNDdpZ05uX0J0cWFvcHY2eWdwcUE3UVJIQUxFT0tUb05FSW1LREhuS2FtWnZLUFBNdUU0WkNrcnlZbFEtUU91bGNTQ0txQ3hSQzdQSngxWlJkY0dyRE42dFZPWUNSTzhfc0hpQQ?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Straight Talk on Curls’ podcast with Taapsee Pannu](https://news.google.com/rss/articles/CBMisAFBVV95cUxObC1HZFZoTFFWamFld0NfMTJHU1hnUWNCWXFVNXB5Y2NOQ1dhQmItRGd1c0VfYmJPblNfNWxHVDQ2QkZUQjlHcVpJNTNydC1oSzVEdkZUUUFYbDVER2g1M0RZZHIxbVR6WVAxSUZjZzR0c280ZEg3MEZCbjZSc0ljd3VacWJURHFPVTYySHYtUDJkRkFNa1RMcHFVWk9Pb000ZGpGelEwQk5OTDI1WTRfRw?oc=5) (afaqs!) `Launch`
-- [Dove and Reebok Launch ‘Crack The Code’ Campaign to Promote Self-Expression Through Dance and Fashion](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNEZmV5T2VlWGExTnphSkNuc1R5NlFSTkp4Z0xtYld5MGUwVUwxeDNUdkptQV96U29wWk9zQTdDRERIekRRY3pVU3llZFFNb3JhS3BxZ1JNcWhPcmNocXlJYVMyOXZUazlCamtMZUktNl81cGZzZ25Db0cxdjVzQ0ZIektWMHlkMk12aWEzYlktSTEzelBGN0JuYnBObWFXLTduVUtTaGI2TXZjSzlOMkdnNnM4U3Y3ZUNONlpQTjl6NkZLX0gw?oc=5) (MediaNews4U) `Campaign`
-- [A compliment a day keeps the curl doubts away. 💁‍♀️✨​](https://www.youtube.com/watch?v=lLMFNgX7CT4) (YouTube)
-- [Taapsee Pannu and Dove launch Straight Talk on Curls to challenge perceptions around natural hair](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmNCenJMcTdjLUJLY0VSdUF5TFAxcFdiWDRtQ3FBR1RHdzJiLU95N3UxcVlLMUhMVmIwWGk4enJwSThtd29HM3Z0bnBMdWZMQkhYaU4zYkNQZHFXRkJVU3lTLVRyUDVWa1lNbW4tRHdKQ0QzaUFlQTI2d3U5TU8xcHNzRnpRRGF3cEx2dm9pV0JPZ2pKUDQzR2dFWFZHNUd3YVdoeWdzUkppQ3VoVnJERlViSE9wQ0wyTGhHaUF4MkhDUUtPTkZ0U1pVWXloWksxUFZTUmhpY2o0cU02Q0E?oc=5) (Bollywood Hungama)
-- [Your wedding. Your curls. Your rules.](https://www.youtube.com/watch?v=htkmHmk6GYk) (YouTube)
+- [Who said curls are only about hair?](https://www.youtube.com/watch?v=yxqGaWszvGA) (YouTube)
+- [Myths about curls? Not on this court's watch.​](https://www.youtube.com/watch?v=s8aA_Tm4w3o) (YouTube)
+- [A win is made better when your hair is having a moment!](https://www.youtube.com/watch?v=BzXwcctGB2Q) (YouTube)
 
 ## Nivea (1 items)
 - [Find Your NIVEA Favorites](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NHBtVDdpMkhwRHhuZXpJZVdhTThVNm9TUU1sOW8zNFhHV3k3bC0zYVJ6SWI5YVhySHlMWWxMOE1QeGo5UDlzSktuWHNOTTlrWERPNWJPcjUzUQ?oc=5) (NIVEA)
 
 ## Pears (1 items)
 - [GLOBAL MARKET OVERVIEW PEARS](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSC1Ia1dnYzc2Y2k2Ukl1cVpRUTZYRnRya2hxTk9CUy1sbGJRVWVSdGMyTnBUdUFRMFVjaE9fZEdrN250OFFiN01OMU84ajgxN1hEcnczVDlrM1pjckhQM2NJTUdIY2FVaVM4QzZYQnRQdUMzVENfX3NpdWdmV1ZydlNGdWVyalEtaWtCcDhWMA?oc=5) (FreshPlaza)
-
-## Chemist at Play (1 items)
-- [How to Add Chemist at Play Vitamin C Serum to Your Daily Skincare Routine](https://news.google.com/rss/articles/CBMickFVX3lxTE5TZVpYbWlWNHpXRTdOMVE3aFhfa3RUWUZ0NW9qTzRGRVdvSVAxT280Y09uTnRNQkF6d2JHTkJvajNQMWpNczlNSDM5aXozT2JRYzhkcmxyYkRXUzBkSnZTQ25FajctQkRiRGpEcWZ3ZnJmZw?oc=5) (Brand website)
 
 ## Love Beauty and Planet (2 items)
 - [Waveology 101 | Ep 1: Wavy Hair Basics + Your Wash Day Routine💚](https://www.youtube.com/watch?v=mChUjg9kBCQ) (YouTube)
