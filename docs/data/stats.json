@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:12:34.257201+00:00",
+ "updated": "2026-12-13T16:30:01.781514+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -290,7 +290,7 @@
    "Ghar Soaps": 3
   },
   "2026-12-07": {
-   "Fiama": 1,
+   "Fiama": 2,
    "Dove": 18,
    "Nivea": 1,
    "Pears": 1,
@@ -383,12 +383,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 4
+   "found": 5
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 33
+   "found": 43
   },
   {
    "source": "Official: Dove",
@@ -430,7 +430,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 10
+   "found": 8
   },
   {
    "source": "Official: Pears",
@@ -451,7 +451,7 @@
   {
    "source": "Trade press: Palmolive",
    "ok": true,
-   "found": 2
+   "found": 7
   },
   {
    "source": "Official: Palmolive",
@@ -477,7 +477,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 8
+   "found": 7
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -514,7 +514,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 30
+   "found": 44
   },
   {
    "source": "Official: Lux",
@@ -535,12 +535,12 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 48
+   "found": 51
   },
   {
    "source": "Official: Santoor",
    "ok": true,
-   "found": 3
+   "found": 2
   },
   {
    "source": "YouTube: Santoor",
@@ -561,7 +561,7 @@
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 7
+   "found": 6
   },
   {
    "source": "YouTube: Mamaearth",
@@ -602,28 +602,28 @@
   },
   {
    "source": "Products: Fiama",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 73
   },
   {
    "source": "Products: Dove",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 26
   },
   {
    "source": "Products: Chemist at Play",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 31
   },
   {
    "source": "Products: Love Beauty and Planet",
    "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "error": "no matching products found"
   },
   {
    "source": "Products: Mamaearth",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 64
   }
  ]
 }
