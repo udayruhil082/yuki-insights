@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:53:02.948399+00:00",
+ "updated": "2026-12-15T22:00:14.729035+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -265,7 +265,7 @@
   },
   "2026-11-30": {
    "Fiama": 2,
-   "Dove": 22,
+   "Dove": 23,
    "Nivea": 0,
    "Pears": 4,
    "Palmolive": 0,
@@ -291,26 +291,26 @@
   },
   "2026-12-14": {
    "Fiama": 0,
-   "Dove": 9,
-   "Nivea": 0,
-   "Pears": 0,
+   "Dove": 12,
+   "Nivea": 1,
+   "Pears": 1,
    "Palmolive": 0,
-   "Chemist at Play": 2,
+   "Chemist at Play": 6,
    "Love Beauty and Planet": 0,
    "Lux": 1,
    "Santoor": 0,
-   "Mamaearth": 0,
+   "Mamaearth": 2,
    "Ghar Soaps": 0
   }
  },
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Campaign": 9,
+   "Campaign": 10,
    "Launch": 2,
    "Purpose": 3,
    "Partnership": 2,
-   "Influencer": 1
+   "Influencer": 2
   },
   "Nivea": {
    "Campaign": 4,
@@ -333,7 +333,7 @@
   },
   "Santoor": {},
   "Mamaearth": {
-   "Product": 4,
+   "Product": 6,
    "Launch": 2,
    "Pricing & Promo": 2
   },
@@ -363,12 +363,12 @@
   {
    "source": "News: Fiama",
    "ok": true,
-   "found": 0
+   "found": 2
   },
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 20
+   "found": 17
   },
   {
    "source": "Official: Fiama",
@@ -384,12 +384,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 7
+   "found": 11
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 51
+   "found": 26
   },
   {
    "source": "Official: Dove",
@@ -405,12 +405,12 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 3
+   "found": 2
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 52
+   "found": 72
   },
   {
    "source": "Official: Nivea",
@@ -426,12 +426,12 @@
   {
    "source": "News: Pears",
    "ok": true,
-   "found": 2
+   "found": 3
   },
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 0
+   "found": 8
   },
   {
    "source": "Official: Pears",
@@ -452,7 +452,7 @@
   {
    "source": "Trade press: Palmolive",
    "ok": true,
-   "found": 7
+   "found": 2
   },
   {
    "source": "Official: Palmolive",
@@ -478,7 +478,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 8
+   "found": 12
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -510,12 +510,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 53
+   "found": 47
   },
   {
    "source": "Official: Lux",
@@ -557,12 +557,12 @@
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 63
+   "found": 65
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 5
+   "found": 7
   },
   {
    "source": "YouTube: Mamaearth",
@@ -594,7 +594,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 26
+   "found": 27
   },
   {
    "source": "Logged posts",
@@ -624,7 +624,7 @@
   {
    "source": "Products: Mamaearth",
    "ok": true,
-   "found": 64
+   "found": 60
   }
  ]
 }

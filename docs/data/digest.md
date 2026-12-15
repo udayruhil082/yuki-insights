@@ -1,41 +1,46 @@
-# Yuki Insights weekly digest (07 Dec to 14 Dec 2026)
+# Yuki Insights weekly digest (08 Dec to 15 Dec 2026)
 
-**Mentions this week:** Dove 28, Mamaearth 4, Chemist at Play 2, Fiama 2, Category 2, Love Beauty and Planet 2, Lux 1, Pears 1, Nivea 1, Ghar Soaps 1
+**Mentions this week:** Dove 29, Chemist at Play 6, Mamaearth 4, Nivea 2, Pears 2, Fiama 2, Category 2, Lux 1, Love Beauty and Planet 1, Ghar Soaps 1
 
 ## Fiama (2 items)
 - [Wedding invites piling up? Let Fiama De-Tan Scrub refresh your skin for every celebration! ✨💃](https://www.youtube.com/watch?v=_iZJONJvzeU) (YouTube)
 - [Blackcurrant & Bearberry for berry-boosted shine! Get smooth, moisturised skin with Fiama Shower Gel](https://www.youtube.com/watch?v=YrdYLLeqwWI) (YouTube)
 
-## Dove (28 items, 5 big moves)
+## Dove (29 items, 6 big moves)
 - [Dove Launches Derma Face+ Cleansers In India, Introduces ‘Sinkfluencing’ Campaign](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcWRaWXZndTNqVWlRYVl6bWNpWWRNUFNIZmU2Sk5XRUs5emVNTktGZTFqcVhHcTY0MjJuT18zZ3NRRllUVWlOVUR1RHZZenVXRHlkZ29DMHBUTE45d09BU3JrTGgyZw?oc=5) (IFAB MEDIA) `Campaign`
+- [Dove enters face care with Derma Face+ Cleansers and a ‘Sinkfluencing’ campaign](https://news.google.com/rss/articles/CBMiogFBVV95cUxON28weEE3LVI0NEpfRFFmUVgwYV9nX3NRbTh3dXFaYW56OEstTGlRczJnOTQ3OExMcGNRR1BVT1V0aS1mVnJDRmVpM19xbW1lYmw1TGJMV0xvRmpacVVsYTVIeTg0X0NERC1Wa1FVNF9sQVZuay1NWE1odFpucmxBVFo1SG9FU3ZLVV9HNlh6QTNWQkxQdTBMd2p4NjNwSHRHanc?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Sinkfluencing’ campaign to promote Derma Face+ cleansers](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSHBRTTZQOVdYT0dXREcwcTVWTVZQQ1NydVVncmJRUXVWdndIRld5X3pGdWRzQk1wT2J6LU1FcjVnTGFaSkNGTDdzSEtoSldZZnRTbDJlMkpfekF2YjhaaWJHa1BPaXQ1em1iRS1sQWYzUnYwVTNjQU4yQ2Foek5kQktUcDVrVXBsdkZQSVFJM2dKamJHREcyaWh2SDBzRjZtRlh1VWFSY21KS3Q4ZS11QWU4Z3NxSU1qQ2lFY24wc1NBaHh1YWstZlhWTUNDY0txcjRfTUQzVjZ3WGdiUUR4eTFyc29Ca0NL0gHuAUFVX3lxTE9kNWIzOXB3aUkyX3RmbWpiNkoteUw2c25ZX1V5ek5pakEtZDdZTGlMQnJpZkZYVGU5eDI0ak5OLU93VjBma2NXQWFmQ3JCY3gxTm9oQXRNZmRqZm1hOHNzbl9lSS1KRlp0ZXFqOW1LQWd5LUNxeFRIQVFHcTNBSlVZalNxMWNEejQxWVNRZTlNZVBTWWtTSW15VWdUdWp5NjBuWW9rS0ktYmdNZFF2bXphUUlidzJ5Y2JYOGFOUV9jNWk2VUl6VlZOTTVNbTRhTHk1MG83U3BmaGdUY2JycE9mRlAwc2E3MW5vVzRubFE?oc=5) (ET BrandEquity) `Campaign`
 - [This week in ads: The campaigns putting ixigo, Titan, Dove and more in the spotlight](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GVTEwNkdHT2hDdjNmSEh0cHF1NkpVOWJKeGFzd0pqU1l2V2VVTk5FMnF3ZDV4bTU0emkwZ0dxSzZEZjYzTjROY05Ycmp3Z0liYjdJM1ZEMDhwQzVpYXk2SQ?oc=5) (Adgully) `Campaign`
 - [Dove extends ‘Reclaim Your Curls’ campaign with Taapsee Pannu-led podcast](https://news.google.com/rss/articles/CBMingFBVV95cUxNU1YxSElVc1VVMGNiNkNtTklvemNkN1pIQXh3R3JjRkdoa2ZOZVFKcHZZSEk2VWR4cEtPNDdpZ05uX0J0cWFvcHY2eWdwcUE3UVJIQUxFT0tUb05FSW1LREhuS2FtWnZLUFBNdUU0WkNrcnlZbFEtUU91bGNTQ0txQ3hSQzdQSngxWlJkY0dyRE42dFZPWUNSTzhfc0hpQQ?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Straight Talk on Curls’ podcast with Taapsee Pannu](https://news.google.com/rss/articles/CBMisAFBVV95cUxObC1HZFZoTFFWamFld0NfMTJHU1hnUWNCWXFVNXB5Y2NOQ1dhQmItRGd1c0VfYmJPblNfNWxHVDQ2QkZUQjlHcVpJNTNydC1oSzVEdkZUUUFYbDVER2g1M0RZZHIxbVR6WVAxSUZjZzR0c280ZEg3MEZCbjZSc0ljd3VacWJURHFPVTYySHYtUDJkRkFNa1RMcHFVWk9Pb000ZGpGelEwQk5OTDI1WTRfRw?oc=5) (afaqs!) `Launch`
-- [Say Goodbye to Hair Fall Due to Breakage | Dove Hair Fall Rescue | Hindi](https://www.youtube.com/watch?v=lmPX28YaV9M) (YouTube)
 
-## Nivea (1 items)
+## Nivea (2 items)
+- [Senior Brand Manager NIVEA DEO](https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWUg4Z3Nsa3VCWHg1RE9IamZpOGJ6VFpmZE51SVdheVNZWVQ5Y1I5amRFY2xYT0dXa0ZZTE5fcTQ5NFBvXzR0c3k2bDRaT2pqQm5teVZFdzZRRnVrY1lLQXM4UEJaOTRGaU9qODBRS2hFNUExb1U4N1lvTQ?oc=5) (Brand website)
 - [Find Your NIVEA Favorites](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NHBtVDdpMkhwRHhuZXpJZVdhTThVNm9TUU1sOW8zNFhHV3k3bC0zYVJ6SWI5YVhySHlMWWxMOE1QeGo5UDlzSktuWHNOTTlrWERPNWJPcjUzUQ?oc=5) (NIVEA)
 
-## Pears (1 items)
+## Pears (2 items)
+- [Pears Family Investment Manager Opens Up To External Investors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHlNM1NTc1FsTGg2c2JSMWx5cE5ZWjNCOVI1TVNWRzdjWXhVM0NkUVJFeDdxNHdWdjlyZ3pQaVJKTmJ5bU8wWEU1NXpEYmoyOU9YaVNmOU9YZGdxcXNnekkxRDhBa3IzN0N0S29mZFVCdnBQNnVQX0JMRDRfTGZkcE9JS18wVF8wOTNPOERLWkRDcVZkcjY3TmdaeW1oRDZtVUdZZVoyX3ZkR0E?oc=5) (Wealth Briefing)
 - [GLOBAL MARKET OVERVIEW PEARS](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSC1Ia1dnYzc2Y2k2Ukl1cVpRUTZYRnRya2hxTk9CUy1sbGJRVWVSdGMyTnBUdUFRMFVjaE9fZEdrN250OFFiN01OMU84ajgxN1hEcnczVDlrM1pjckhQM2NJTUdIY2FVaVM4QzZYQnRQdUMzVENfX3NpdWdmV1ZydlNGdWVyalEtaWtCcDhWMA?oc=5) (FreshPlaza)
 
-## Chemist at Play (2 items)
+## Chemist at Play (6 items)
+- [Chemist at Play Face Scrub for Blackheads and Tan: How to Use It and What to Expect](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNBVnBHUTlzWmMwSzRNOEhQb1IwNng5U2w0MXVnazJ6TDhCcXA2SXlmRDNTcHZkZnh3bEtwMVdha21DbTVfMGV6MDdJVmE4WDZjTFlYWkFtQUV5OEcwcnZnSUktZWtnbXJYZ3V1YjVucVk3RHI4ZllXR0wzUklfN3NJTG5CajBrcEM1Vg?oc=5) (Brand website)
+- [Choosing a Chemist at Play Face Wash: Acne Control vs Gentle Exfoliation](https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUNNSlFTeGlxSnd6ck92dVQ4T244OVdiSHlIQThFXzZYdHdzdlV3cXBYbUtNT0RzY1VfWkEzb0VQeUo5TGVCSzJHYUlaWVJuZy03c2pEOW1XX3duWUZoXzRuM3Z3R1BzazdMRWNrTmJ5Vk5id3ZqVWJ0eHFwaGVLRw?oc=5) (Brand website)
+- [Best Chemist at Play Products for Acne-Prone Skin: Face Wash, Serum and Sun Protection](https://news.google.com/rss/articles/CBMic0FVX3lxTE9kTlAyZV9RakN4amw4cXdibVg5cDkwQnVOQXc1dE85cFplU1FiUkdzZGNzV0dpRkcyUi1IaWxfdGtzRmV5cm1lc0hBVE1Ta09SNkhIaDYwMS1CeEJsVE9xSUl0VDRyOEZMS0s4M0RGcjhoR2M?oc=5) (Brand website)
+- [Can Chemist at Play Vitamin C Serum Help with Dark Spots and Uneven Skin Tone?](https://news.google.com/rss/articles/CBMicEFVX3lxTE55ZDdubXZzMmk1T0JlQTMwSWlOMVFNcHNEMXR6TThXaUVYb0RrUGxPcHhpWUg0LS0zVzNvMWVYNlZZVng0R0FnUjBpWjdCTjk0QWlBNXZoWDc1M1pxLWlWVXRuRXIza20yRE1TcEc2LXE?oc=5) (Brand website)
 - [Chemist at Play Underarm Roll-On: Ingredients, Benefits and How It Works](https://news.google.com/rss/articles/CBMid0FVX3lxTE1pOS1PVFFibFFCVUltcm5LS2poRGpYQkNURnNib29GUU9Hazl1R0NNWkk1Mms3UlJtbm1jMlFKTm5rMG84UDJzZkE5Sk8xcjdkeU53RVhMb1FUUnRKOWJrS3p5TmlITVQ5ZGUyMi1jNjNWbFI2a0xZ?oc=5) (Brand website)
 - [Which Chemist At Play Body Wash Should You Choose? A Skin-Type Guide](https://news.google.com/rss/articles/CBMic0FVX3lxTFBWQWRXOGNEc2I1SmttS25mZV8wZi1teTZkSFltYVh4ZXZPSUVOaXVSNzFXMkVpNGx2R2huYUhUMVhEemZKMElrTkpuZ3RoWnZMSmdYbnlGV0dyTS0xOXE2VmxDZlQwN3VEUkNQcTVmdXp6Rnc?oc=5) (Brand website)
 
-## Love Beauty and Planet (2 items)
+## Love Beauty and Planet (1 items)
 - [Waveology 101 | Ep 1: Wavy Hair Basics + Your Wash Day Routine💚](https://www.youtube.com/watch?v=mChUjg9kBCQ) (YouTube)
-- [LOVE BEAUTY & PLANET WAVES LEAVE-IN CONDITIONER | 1-Step for Frizz-Free, Bouncy Waves](https://www.youtube.com/watch?v=CClAq1MPCho) (YouTube) `Sustainability`
 
 ## Lux (1 items, 1 big moves)
 - [Rosalía’s record-breaking LUX Tour concert film to stream on Amazon Music and Prime Video this Christmas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1BvNGxGbkt4Z05KdFdWWkdMVnU0d2VwdHp0WGRHY05Bcmd1eEdDU3llcjRKY0JWeU9WWmhIZWVacWhFUFpBRnYwemp0Tld5T2ZVRlRidEdXUFpKOHc3NXVDMkhVcUFFVUMxRUp5eUhibTlFUUFyVEdDT2tQQUdFMkktcDA5VGZzR2ZmWjU2UFNlR1JtcGhmdWhjVWhOcllXMkpNOV9qN1UxOUpaV1piMjczN0diakIyS0hfbld5MG9maXN3b0RCbg?oc=5) (inkl) `Partnership`
 
 ## Mamaearth (4 items)
+- [Product no longer listed: Rice Dewy Bright Serum Soap with Rice Water & Niacinamide - 100 g](https://mamaearth.in/products/rice-dewy-bright-serum-soap-with-rice-water-niacinamide-100-g) (Brand store) `Product`
+- [Product no longer listed: Ubtan Detan Serum Soap with Turmeric and Kojic Acid - 100 g](https://mamaearth.in/products/ubtan-detan-serum-soap-with-turmeric-and-kojic-acid-100-g) (Brand store) `Product`
 - [Mamaearth marks 10 years with anti-smog drive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPajEyV0xCODFhMDgxbXF2cURGcUwxS3p5RHhRaTk3RE1MQm4tTTM3SFZBV21pWEJOVG1LbUZPdHpFeTdrSmJzU1J1Tm1OUDRKNVlaOFFRUlVNR25VYlRoM1A5WkIyd1RQc0lfUGhtRVYtWmlKR1hzc01JNWRwYzJMRl95dGhpRG1pdEd1QmZ6SU9jWC13WlVqMkxLZjVmZmxELS02RVNVazRJZGVCcGc?oc=5) (Campaign India)
 - [Out of stock: Coco Soft Body Wash For Babies With Coconut Milk & Turmeric - 400 ml](https://mamaearth.in/products/coco-soft-body-wash-for-babies-with-coconut-milk-turmeric-400-ml) (Brand store) `Product`
-- [Mamaearth rolls out anti-smog trucks across Gurugram](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXdneEROY3FqZTdPcmpPM1ptaXBXSjZvM2luZC1ydW9IZ3FJemJlZ1JUVy1jUUhmV2ctSFlMWVJjMkxjTVMyLXgzSTdBSk9IVjVZM3BKTHdxQlhlTjBVZ05RU0tFMXFQT2F2bkItTk9vRXZOREpGZVlwREw4OUhiTVJOc0tub19mNHlHZHBFYk4zcjZ4MWhwbmdfYmVwR2owT3NQZVVwRXFDelpDMDd6QzlTcVRFUUl2VVpN0gHCAUFVX3lxTE9vVzdRXy10QW9JRHpEc3luWmkyLXdvMF9pUXhWVmpQdDhrRmZ5clVSTUtyQzQzWEZDcnJvSTFwZktUdk1YWTlzeWlmS1F2RGtjNnkweGpvUHhjR29kcUNGR05vR2ltbjVHcWVVYm81ZF96bDE2RHM0ZFUwQ2gtUjdHWVdJbkkxei1ZaHo4MzRCOFRXeEx4Mk1NOHFtVk5DTGJBZENJd01Hc1lDRVhOdXdsR0hCM2pILXQ5ZlhKclhYWnNR?oc=5) (BusinessLine)
-- [Skin Care - Mamaearth](https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVRMVVhHQmRDcmVRZTVtc0FlcGU4TVd6OVMyUUlCZV8zNVFESG9QdF8yYU8tMEg2QS1SMEh6NjBqem5kRTJZMno1UzJJeTZvclZtZ2tWWFd6d0t3U2pIeHFZYzBxNGdCQVZCQUZpdlRiXzNpVV9ZLXVGWkJYZ0NmbWc4N1A?oc=5) (Mamaearth)
 
 ## Ghar Soaps (1 items)
 - [Adah Sharma Recommends Ghar Soaps Magic Facewash ✨Horizontal Video  Final](https://www.youtube.com/watch?v=mzQF8wzgXsE) (YouTube)
