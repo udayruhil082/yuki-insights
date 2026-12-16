@@ -1,12 +1,13 @@
-# Yuki Insights weekly digest (08 Dec to 15 Dec 2026)
+# Yuki Insights weekly digest (09 Dec to 16 Dec 2026)
 
-**Mentions this week:** Dove 29, Chemist at Play 6, Mamaearth 4, Nivea 2, Pears 2, Fiama 2, Category 2, Lux 1, Love Beauty and Planet 1, Ghar Soaps 1
+**Mentions this week:** Dove 27, Chemist at Play 6, Mamaearth 4, Fiama 3, Lux 2, Pears 2, Nivea 1, Category 1, Love Beauty and Planet 1
 
-## Fiama (2 items)
+## Fiama (3 items)
+- [Berry-boosted shine with Fiama Blackcurrant & Bearberry Shower Gel! 💜](https://www.youtube.com/watch?v=cwtUI_XODJY) (YouTube)
 - [Wedding invites piling up? Let Fiama De-Tan Scrub refresh your skin for every celebration! ✨💃](https://www.youtube.com/watch?v=_iZJONJvzeU) (YouTube)
 - [Blackcurrant & Bearberry for berry-boosted shine! Get smooth, moisturised skin with Fiama Shower Gel](https://www.youtube.com/watch?v=YrdYLLeqwWI) (YouTube)
 
-## Dove (29 items, 6 big moves)
+## Dove (27 items, 6 big moves)
 - [Dove Launches Derma Face+ Cleansers In India, Introduces ‘Sinkfluencing’ Campaign](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcWRaWXZndTNqVWlRYVl6bWNpWWRNUFNIZmU2Sk5XRUs5emVNTktGZTFqcVhHcTY0MjJuT18zZ3NRRllUVWlOVUR1RHZZenVXRHlkZ29DMHBUTE45d09BU3JrTGgyZw?oc=5) (IFAB MEDIA) `Campaign`
 - [Dove enters face care with Derma Face+ Cleansers and a ‘Sinkfluencing’ campaign](https://news.google.com/rss/articles/CBMiogFBVV95cUxON28weEE3LVI0NEpfRFFmUVgwYV9nX3NRbTh3dXFaYW56OEstTGlRczJnOTQ3OExMcGNRR1BVT1V0aS1mVnJDRmVpM19xbW1lYmw1TGJMV0xvRmpacVVsYTVIeTg0X0NERC1Wa1FVNF9sQVZuay1NWE1odFpucmxBVFo1SG9FU3ZLVV9HNlh6QTNWQkxQdTBMd2p4NjNwSHRHanc?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Sinkfluencing’ campaign to promote Derma Face+ cleansers](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSHBRTTZQOVdYT0dXREcwcTVWTVZQQ1NydVVncmJRUXVWdndIRld5X3pGdWRzQk1wT2J6LU1FcjVnTGFaSkNGTDdzSEtoSldZZnRTbDJlMkpfekF2YjhaaWJHa1BPaXQ1em1iRS1sQWYzUnYwVTNjQU4yQ2Foek5kQktUcDVrVXBsdkZQSVFJM2dKamJHREcyaWh2SDBzRjZtRlh1VWFSY21KS3Q4ZS11QWU4Z3NxSU1qQ2lFY24wc1NBaHh1YWstZlhWTUNDY0txcjRfTUQzVjZ3WGdiUUR4eTFyc29Ca0NL0gHuAUFVX3lxTE9kNWIzOXB3aUkyX3RmbWpiNkoteUw2c25ZX1V5ek5pakEtZDdZTGlMQnJpZkZYVGU5eDI0ak5OLU93VjBma2NXQWFmQ3JCY3gxTm9oQXRNZmRqZm1hOHNzbl9lSS1KRlp0ZXFqOW1LQWd5LUNxeFRIQVFHcTNBSlVZalNxMWNEejQxWVNRZTlNZVBTWWtTSW15VWdUdWp5NjBuWW9rS0ktYmdNZFF2bXphUUlidzJ5Y2JYOGFOUV9jNWk2VUl6VlZOTTVNbTRhTHk1MG83U3BmaGdUY2JycE9mRlAwc2E3MW5vVzRubFE?oc=5) (ET BrandEquity) `Campaign`
@@ -14,9 +15,8 @@
 - [Dove extends ‘Reclaim Your Curls’ campaign with Taapsee Pannu-led podcast](https://news.google.com/rss/articles/CBMingFBVV95cUxNU1YxSElVc1VVMGNiNkNtTklvemNkN1pIQXh3R3JjRkdoa2ZOZVFKcHZZSEk2VWR4cEtPNDdpZ05uX0J0cWFvcHY2eWdwcUE3UVJIQUxFT0tUb05FSW1LREhuS2FtWnZLUFBNdUU0WkNrcnlZbFEtUU91bGNTQ0txQ3hSQzdQSngxWlJkY0dyRE42dFZPWUNSTzhfc0hpQQ?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Straight Talk on Curls’ podcast with Taapsee Pannu](https://news.google.com/rss/articles/CBMisAFBVV95cUxObC1HZFZoTFFWamFld0NfMTJHU1hnUWNCWXFVNXB5Y2NOQ1dhQmItRGd1c0VfYmJPblNfNWxHVDQ2QkZUQjlHcVpJNTNydC1oSzVEdkZUUUFYbDVER2g1M0RZZHIxbVR6WVAxSUZjZzR0c280ZEg3MEZCbjZSc0ljd3VacWJURHFPVTYySHYtUDJkRkFNa1RMcHFVWk9Pb000ZGpGelEwQk5OTDI1WTRfRw?oc=5) (afaqs!) `Launch`
 
-## Nivea (2 items)
+## Nivea (1 items)
 - [Senior Brand Manager NIVEA DEO](https://news.google.com/rss/articles/CBMie0FVX3lxTE1OWUg4Z3Nsa3VCWHg1RE9IamZpOGJ6VFpmZE51SVdheVNZWVQ5Y1I5amRFY2xYT0dXa0ZZTE5fcTQ5NFBvXzR0c3k2bDRaT2pqQm5teVZFdzZRRnVrY1lLQXM4UEJaOTRGaU9qODBRS2hFNUExb1U4N1lvTQ?oc=5) (Brand website)
-- [Find Your NIVEA Favorites](https://news.google.com/rss/articles/CBMiWkFVX3lxTE01NHBtVDdpMkhwRHhuZXpJZVdhTThVNm9TUU1sOW8zNFhHV3k3bC0zYVJ6SWI5YVhySHlMWWxMOE1QeGo5UDlzSktuWHNOTTlrWERPNWJPcjUzUQ?oc=5) (NIVEA)
 
 ## Pears (2 items)
 - [Pears Family Investment Manager Opens Up To External Investors](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHlNM1NTc1FsTGg2c2JSMWx5cE5ZWjNCOVI1TVNWRzdjWXhVM0NkUVJFeDdxNHdWdjlyZ3pQaVJKTmJ5bU8wWEU1NXpEYmoyOU9YaVNmOU9YZGdxcXNnekkxRDhBa3IzN0N0S29mZFVCdnBQNnVQX0JMRDRfTGZkcE9JS18wVF8wOTNPOERLWkRDcVZkcjY3TmdaeW1oRDZtVUdZZVoyX3ZkR0E?oc=5) (Wealth Briefing)
@@ -33,7 +33,8 @@
 ## Love Beauty and Planet (1 items)
 - [Waveology 101 | Ep 1: Wavy Hair Basics + Your Wash Day Routine💚](https://www.youtube.com/watch?v=mChUjg9kBCQ) (YouTube)
 
-## Lux (1 items, 1 big moves)
+## Lux (2 items, 2 big moves)
+- [Rosalía LUX Tour concert film streams on Amazon December 25](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUZUZWFJb2swOTV1LW5scFpOanZ6a05JNm00VmpSTk9YVlA4NHdZLTZTTVZ2Yy11RWtIWUx5Z0ZyRlY2b2tKWFNxZm0yaHdKdURWNUx6dVFOX3JNY01fMU9RVjJsdnE2RC1rdHBwX3p2Q0RkYkd3Vlh0SDBtUURIM1dIMUE0bWM5ZGNkUjFhRXREbVFDclJpNzBiQUkyZVV4NVhn?oc=5) (t2ONLINE) `Partnership`
 - [Rosalía’s record-breaking LUX Tour concert film to stream on Amazon Music and Prime Video this Christmas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1BvNGxGbkt4Z05KdFdWWkdMVnU0d2VwdHp0WGRHY05Bcmd1eEdDU3llcjRKY0JWeU9WWmhIZWVacWhFUFpBRnYwemp0Tld5T2ZVRlRidEdXUFpKOHc3NXVDMkhVcUFFVUMxRUp5eUhibTlFUUFyVEdDT2tQQUdFMkktcDA5VGZzR2ZmWjU2UFNlR1JtcGhmdWhjVWhOcllXMkpNOV9qN1UxOUpaV1piMjczN0diakIyS0hfbld5MG9maXN3b0RCbg?oc=5) (inkl) `Partnership`
 
 ## Mamaearth (4 items)
@@ -41,8 +42,5 @@
 - [Product no longer listed: Ubtan Detan Serum Soap with Turmeric and Kojic Acid - 100 g](https://mamaearth.in/products/ubtan-detan-serum-soap-with-turmeric-and-kojic-acid-100-g) (Brand store) `Product`
 - [Mamaearth marks 10 years with anti-smog drive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPajEyV0xCODFhMDgxbXF2cURGcUwxS3p5RHhRaTk3RE1MQm4tTTM3SFZBV21pWEJOVG1LbUZPdHpFeTdrSmJzU1J1Tm1OUDRKNVlaOFFRUlVNR25VYlRoM1A5WkIyd1RQc0lfUGhtRVYtWmlKR1hzc01JNWRwYzJMRl95dGhpRG1pdEd1QmZ6SU9jWC13WlVqMkxLZjVmZmxELS02RVNVazRJZGVCcGc?oc=5) (Campaign India)
 - [Out of stock: Coco Soft Body Wash For Babies With Coconut Milk & Turmeric - 400 ml](https://mamaearth.in/products/coco-soft-body-wash-for-babies-with-coconut-milk-turmeric-400-ml) (Brand store) `Product`
-
-## Ghar Soaps (1 items)
-- [Adah Sharma Recommends Ghar Soaps Magic Facewash ✨Horizontal Video  Final](https://www.youtube.com/watch?v=mzQF8wzgXsE) (YouTube)
 
 Open the dashboard for everything, and add your 'what Fiama should do' notes there.

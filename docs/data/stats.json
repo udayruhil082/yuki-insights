@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:00:14.729035+00:00",
+ "updated": "2026-12-16T13:40:38.441220+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -290,14 +290,14 @@
    "Ghar Soaps": 1
   },
   "2026-12-14": {
-   "Fiama": 0,
+   "Fiama": 1,
    "Dove": 12,
    "Nivea": 1,
    "Pears": 1,
    "Palmolive": 0,
    "Chemist at Play": 6,
    "Love Beauty and Planet": 0,
-   "Lux": 1,
+   "Lux": 2,
    "Santoor": 0,
    "Mamaearth": 2,
    "Ghar Soaps": 0
@@ -328,7 +328,7 @@
    "Influencer": 1
   },
   "Lux": {
-   "Partnership": 1,
+   "Partnership": 2,
    "Celebrity": 1
   },
   "Santoor": {},
@@ -384,12 +384,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 26
+   "found": 21
   },
   {
    "source": "Official: Dove",
@@ -410,7 +410,7 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 72
+   "found": 36
   },
   {
    "source": "Official: Nivea",
@@ -426,7 +426,7 @@
   {
    "source": "News: Pears",
    "ok": true,
-   "found": 3
+   "found": 2
   },
   {
    "source": "Trade press: Pears",
@@ -510,12 +510,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 0
+   "found": 1
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 47
+   "found": 28
   },
   {
    "source": "Official: Lux",
@@ -552,17 +552,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 10
+   "found": 9
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 65
+   "found": 52
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 7
+   "found": 6
   },
   {
    "source": "YouTube: Mamaearth",
@@ -594,7 +594,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 27
+   "found": 25
   },
   {
    "source": "Logged posts",
