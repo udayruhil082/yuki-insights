@@ -1,13 +1,13 @@
-# Yuki Insights weekly digest (09 Dec to 16 Dec 2026)
+# Yuki Insights weekly digest (10 Dec to 17 Dec 2026)
 
-**Mentions this week:** Dove 27, Chemist at Play 6, Mamaearth 4, Fiama 3, Lux 2, Pears 2, Nivea 1, Category 1, Love Beauty and Planet 1
+**Mentions this week:** Dove 26, Mamaearth 6, Chemist at Play 6, Fiama 3, Lux 3, Pears 2, Nivea 1, Category 1, Love Beauty and Planet 1
 
 ## Fiama (3 items)
 - [Berry-boosted shine with Fiama Blackcurrant & Bearberry Shower Gel! 💜](https://www.youtube.com/watch?v=cwtUI_XODJY) (YouTube)
 - [Wedding invites piling up? Let Fiama De-Tan Scrub refresh your skin for every celebration! ✨💃](https://www.youtube.com/watch?v=_iZJONJvzeU) (YouTube)
 - [Blackcurrant & Bearberry for berry-boosted shine! Get smooth, moisturised skin with Fiama Shower Gel](https://www.youtube.com/watch?v=YrdYLLeqwWI) (YouTube)
 
-## Dove (27 items, 6 big moves)
+## Dove (26 items, 6 big moves)
 - [Dove Launches Derma Face+ Cleansers In India, Introduces ‘Sinkfluencing’ Campaign](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcWRaWXZndTNqVWlRYVl6bWNpWWRNUFNIZmU2Sk5XRUs5emVNTktGZTFqcVhHcTY0MjJuT18zZ3NRRllUVWlOVUR1RHZZenVXRHlkZ29DMHBUTE45d09BU3JrTGgyZw?oc=5) (IFAB MEDIA) `Campaign`
 - [Dove enters face care with Derma Face+ Cleansers and a ‘Sinkfluencing’ campaign](https://news.google.com/rss/articles/CBMiogFBVV95cUxON28weEE3LVI0NEpfRFFmUVgwYV9nX3NRbTh3dXFaYW56OEstTGlRczJnOTQ3OExMcGNRR1BVT1V0aS1mVnJDRmVpM19xbW1lYmw1TGJMV0xvRmpacVVsYTVIeTg0X0NERC1Wa1FVNF9sQVZuay1NWE1odFpucmxBVFo1SG9FU3ZLVV9HNlh6QTNWQkxQdTBMd2p4NjNwSHRHanc?oc=5) (MediaBrief) `Campaign`
 - [Dove launches ‘Sinkfluencing’ campaign to promote Derma Face+ cleansers](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSHBRTTZQOVdYT0dXREcwcTVWTVZQQ1NydVVncmJRUXVWdndIRld5X3pGdWRzQk1wT2J6LU1FcjVnTGFaSkNGTDdzSEtoSldZZnRTbDJlMkpfekF2YjhaaWJHa1BPaXQ1em1iRS1sQWYzUnYwVTNjQU4yQ2Foek5kQktUcDVrVXBsdkZQSVFJM2dKamJHREcyaWh2SDBzRjZtRlh1VWFSY21KS3Q4ZS11QWU4Z3NxSU1qQ2lFY24wc1NBaHh1YWstZlhWTUNDY0txcjRfTUQzVjZ3WGdiUUR4eTFyc29Ca0NL0gHuAUFVX3lxTE9kNWIzOXB3aUkyX3RmbWpiNkoteUw2c25ZX1V5ek5pakEtZDdZTGlMQnJpZkZYVGU5eDI0ak5OLU93VjBma2NXQWFmQ3JCY3gxTm9oQXRNZmRqZm1hOHNzbl9lSS1KRlp0ZXFqOW1LQWd5LUNxeFRIQVFHcTNBSlVZalNxMWNEejQxWVNRZTlNZVBTWWtTSW15VWdUdWp5NjBuWW9rS0ktYmdNZFF2bXphUUlidzJ5Y2JYOGFOUV9jNWk2VUl6VlZOTTVNbTRhTHk1MG83U3BmaGdUY2JycE9mRlAwc2E3MW5vVzRubFE?oc=5) (ET BrandEquity) `Campaign`
@@ -33,11 +33,14 @@
 ## Love Beauty and Planet (1 items)
 - [Waveology 101 | Ep 1: Wavy Hair Basics + Your Wash Day Routine💚](https://www.youtube.com/watch?v=mChUjg9kBCQ) (YouTube)
 
-## Lux (2 items, 2 big moves)
+## Lux (3 items, 2 big moves)
 - [Rosalía LUX Tour concert film streams on Amazon December 25](https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUZUZWFJb2swOTV1LW5scFpOanZ6a05JNm00VmpSTk9YVlA4NHdZLTZTTVZ2Yy11RWtIWUx5Z0ZyRlY2b2tKWFNxZm0yaHdKdURWNUx6dVFOX3JNY01fMU9RVjJsdnE2RC1rdHBwX3p2Q0RkYkd3Vlh0SDBtUURIM1dIMUE0bWM5ZGNkUjFhRXREbVFDclJpNzBiQUkyZVV4NVhn?oc=5) (t2ONLINE) `Partnership`
 - [Rosalía’s record-breaking LUX Tour concert film to stream on Amazon Music and Prime Video this Christmas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1BvNGxGbkt4Z05KdFdWWkdMVnU0d2VwdHp0WGRHY05Bcmd1eEdDU3llcjRKY0JWeU9WWmhIZWVacWhFUFpBRnYwemp0Tld5T2ZVRlRidEdXUFpKOHc3NXVDMkhVcUFFVUMxRUp5eUhibTlFUUFyVEdDT2tQQUdFMkktcDA5VGZzR2ZmWjU2UFNlR1JtcGhmdWhjVWhOcllXMkpNOV9qN1UxOUpaV1piMjczN0diakIyS0hfbld5MG9maXN3b0RCbg?oc=5) (inkl) `Partnership`
+- [Lux++industries+ltd](https://news.google.com/rss/articles/CBMifEFVX3lxTE8weVB2UjZmb0RmWHl5THVWSlhNcnhzV240YVlaV2x5ZkdYYVdCUHZMYmlEZmFIblBLU0VDd1VIc1Z3bHVrckNkUWRnR0EtMWJIeldQNUpqT3IwUmx0TTMwUUVOMmE1RkFWOGhJTGJlTHBZMlJLUjJXelVJS0k?oc=5) (ET BrandEquity)
 
-## Mamaearth (4 items)
+## Mamaearth (6 items)
+- [Mamaearth Lemon Aloe Anti Dandruff Shampoo](https://www.youtube.com/watch?v=oLhweydJvro) (YouTube)
+- [Mamaearth Birthday Sale Is LIVE! 🛍️ Don't Miss This!](https://www.youtube.com/watch?v=JgrWx2nf3Oo) (YouTube) `Pricing & Promo`
 - [Product no longer listed: Rice Dewy Bright Serum Soap with Rice Water & Niacinamide - 100 g](https://mamaearth.in/products/rice-dewy-bright-serum-soap-with-rice-water-niacinamide-100-g) (Brand store) `Product`
 - [Product no longer listed: Ubtan Detan Serum Soap with Turmeric and Kojic Acid - 100 g](https://mamaearth.in/products/ubtan-detan-serum-soap-with-turmeric-and-kojic-acid-100-g) (Brand store) `Product`
 - [Mamaearth marks 10 years with anti-smog drive](https://news.google.com/rss/articles/CBMirgFBVV95cUxPajEyV0xCODFhMDgxbXF2cURGcUwxS3p5RHhRaTk3RE1MQm4tTTM3SFZBV21pWEJOVG1LbUZPdHpFeTdrSmJzU1J1Tm1OUDRKNVlaOFFRUlVNR25VYlRoM1A5WkIyd1RQc0lfUGhtRVYtWmlKR1hzc01JNWRwYzJMRl95dGhpRG1pdEd1QmZ6SU9jWC13WlVqMkxLZjVmZmxELS02RVNVazRJZGVCcGc?oc=5) (Campaign India)

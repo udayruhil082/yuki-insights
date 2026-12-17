@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:40:38.441220+00:00",
+ "updated": "2026-12-17T08:44:58.919262+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -297,9 +297,9 @@
    "Palmolive": 0,
    "Chemist at Play": 6,
    "Love Beauty and Planet": 0,
-   "Lux": 2,
+   "Lux": 3,
    "Santoor": 0,
-   "Mamaearth": 2,
+   "Mamaearth": 4,
    "Ghar Soaps": 0
   }
  },
@@ -333,9 +333,9 @@
   },
   "Santoor": {},
   "Mamaearth": {
+   "Pricing & Promo": 3,
    "Product": 6,
-   "Launch": 2,
-   "Pricing & Promo": 2
+   "Launch": 2
   },
   "Ghar Soaps": {
    "Partnership": 1,
@@ -368,7 +368,7 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 17
+   "found": 14
   },
   {
    "source": "Official: Fiama",
@@ -389,12 +389,12 @@
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 21
+   "found": 26
   },
   {
    "source": "Official: Dove",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "source": "YouTube: Dove",
@@ -410,12 +410,12 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 36
+   "found": 53
   },
   {
    "source": "Official: Nivea",
-   "ok": true,
-   "found": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "YouTube: Nivea",
@@ -431,7 +431,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 8
+   "found": 7
   },
   {
    "source": "Official: Pears",
@@ -446,8 +446,8 @@
   },
   {
    "source": "News: Palmolive",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Trade press: Palmolive",
@@ -478,7 +478,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -510,12 +510,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 1
+   "found": 0
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 28
+   "found": 31
   },
   {
    "source": "Official: Lux",
@@ -552,17 +552,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 9
+   "found": 13
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 52
+   "found": 65
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 6
+   "found": 7
   },
   {
    "source": "YouTube: Mamaearth",
@@ -594,7 +594,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 25
+   "found": 14
   },
   {
    "source": "Logged posts",
