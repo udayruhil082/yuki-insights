@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:44:58.919262+00:00",
+ "updated": "2026-12-18T08:39:39.112946+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -147,7 +147,7 @@
  ],
  "share_of_voice": {
   "2026-09-28": {
-   "Fiama": 2,
+   "Fiama": 3,
    "Dove": 0,
    "Nivea": 0,
    "Pears": 0,
@@ -213,7 +213,7 @@
   },
   "2026-11-02": {
    "Fiama": 5,
-   "Dove": 6,
+   "Dove": 7,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
@@ -297,10 +297,10 @@
    "Palmolive": 0,
    "Chemist at Play": 6,
    "Love Beauty and Planet": 0,
-   "Lux": 3,
+   "Lux": 4,
    "Santoor": 0,
-   "Mamaearth": 4,
-   "Ghar Soaps": 0
+   "Mamaearth": 5,
+   "Ghar Soaps": 1
   }
  },
  "tags_90d": {
@@ -368,12 +368,12 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 14
+   "found": 13
   },
   {
    "source": "Official: Fiama",
    "ok": true,
-   "found": 4
+   "found": 5
   },
   {
    "source": "YouTube: Fiama",
@@ -384,12 +384,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 12
+   "found": 13
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 26
+   "found": 29
   },
   {
    "source": "Official: Dove",
@@ -405,17 +405,17 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 2
+   "found": 1
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 53
+   "found": 55
   },
   {
    "source": "Official: Nivea",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 10
   },
   {
    "source": "YouTube: Nivea",
@@ -431,7 +431,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 7
+   "found": 9
   },
   {
    "source": "Official: Pears",
@@ -446,8 +446,8 @@
   },
   {
    "source": "News: Palmolive",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "source": "Trade press: Palmolive",
@@ -515,7 +515,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 31
+   "found": 37
   },
   {
    "source": "Official: Lux",
@@ -536,7 +536,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 19
+   "found": 21
   },
   {
    "source": "Official: Santoor",
@@ -552,12 +552,12 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 13
+   "found": 17
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 65
+   "found": 61
   },
   {
    "source": "Official: Mamaearth",
@@ -573,7 +573,7 @@
   {
    "source": "News: Ghar Soaps",
    "ok": true,
-   "found": 1
+   "found": 2
   },
   {
    "source": "Trade press: Ghar Soaps",
@@ -594,7 +594,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 14
+   "found": 10
   },
   {
    "source": "Logged posts",
