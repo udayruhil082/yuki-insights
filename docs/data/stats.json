@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:22:24.486460+00:00",
+ "updated": "2026-12-20T08:37:48.206899+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,15 +291,15 @@
   },
   "2026-12-14": {
    "Fiama": 1,
-   "Dove": 12,
+   "Dove": 13,
    "Nivea": 1,
    "Pears": 1,
-   "Palmolive": 0,
+   "Palmolive": 1,
    "Chemist at Play": 6,
    "Love Beauty and Planet": 0,
    "Lux": 4,
    "Santoor": 0,
-   "Mamaearth": 9,
+   "Mamaearth": 10,
    "Ghar Soaps": 1
   }
  },
@@ -333,8 +333,8 @@
   },
   "Santoor": {},
   "Mamaearth": {
+   "Product": 7,
    "Pricing & Promo": 3,
-   "Product": 6,
    "Launch": 2
   },
   "Ghar Soaps": {
@@ -368,7 +368,7 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 16
+   "found": 17
   },
   {
    "source": "Official: Fiama",
@@ -389,7 +389,7 @@
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 30
+   "found": 33
   },
   {
    "source": "Official: Dove",
@@ -405,17 +405,17 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 1
+   "found": 2
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 57
+   "found": 56
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 10
+   "found": 11
   },
   {
    "source": "YouTube: Nivea",
@@ -452,7 +452,7 @@
   {
    "source": "Trade press: Palmolive",
    "ok": true,
-   "found": 2
+   "found": 3
   },
   {
    "source": "Official: Palmolive",
@@ -478,7 +478,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -515,7 +515,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 39
+   "found": 38
   },
   {
    "source": "Official: Lux",
@@ -536,12 +536,12 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 22
+   "found": 26
   },
   {
    "source": "Official: Santoor",
    "ok": true,
-   "found": 2
+   "found": 1
   },
   {
    "source": "YouTube: Santoor",
@@ -552,12 +552,12 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 14
+   "found": 17
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 59
+   "found": 63
   },
   {
    "source": "Official: Mamaearth",
