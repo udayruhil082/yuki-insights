@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:27:04.655185+00:00",
+ "updated": "2026-12-22T09:24:35.734931+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -240,7 +240,7 @@
   "2026-11-23": {
    "Fiama": 2,
    "Dove": 1,
-   "Nivea": 15,
+   "Nivea": 16,
    "Pears": 2,
    "Palmolive": 0,
    "Chemist at Play": 12,
@@ -253,7 +253,7 @@
   "2026-11-30": {
    "Fiama": 2,
    "Dove": 23,
-   "Nivea": 0,
+   "Nivea": 1,
    "Pears": 4,
    "Palmolive": 0,
    "Chemist at Play": 1,
@@ -291,8 +291,8 @@
   },
   "2026-12-21": {
    "Fiama": 0,
-   "Dove": 5,
-   "Nivea": 1,
+   "Dove": 7,
+   "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 0,
@@ -313,6 +313,8 @@
    "Influencer": 2
   },
   "Nivea": {
+   "Influencer": 1,
+   "Pricing & Promo": 1,
    "Campaign": 4,
    "Partnership": 1,
    "Purpose": 1
@@ -363,12 +365,12 @@
   {
    "source": "News: Fiama",
    "ok": true,
-   "found": 2
+   "found": 1
   },
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 17
+   "found": 15
   },
   {
    "source": "Official: Fiama",
@@ -384,12 +386,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 13
+   "found": 15
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 35
+   "found": 34
   },
   {
    "source": "Official: Dove",
@@ -405,7 +407,7 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 3
+   "found": 4
   },
   {
    "source": "Trade press: Nivea",
@@ -415,7 +417,7 @@
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "source": "YouTube: Nivea",
@@ -431,7 +433,7 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 8
+   "found": 6
   },
   {
    "source": "Official: Pears",
@@ -452,7 +454,7 @@
   {
    "source": "Trade press: Palmolive",
    "ok": true,
-   "found": 3
+   "found": 2
   },
   {
    "source": "Official: Palmolive",
@@ -472,13 +474,13 @@
   },
   {
    "source": "Trade press: Chemist at Play",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 12
+   "found": 10
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -509,13 +511,13 @@
   },
   {
    "source": "News: Lux",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 39
+   "found": 41
   },
   {
    "source": "Official: Lux",
@@ -552,12 +554,12 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 15
+   "found": 16
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 60
+   "found": 61
   },
   {
    "source": "Official: Mamaearth",
@@ -583,7 +585,7 @@
   {
    "source": "Official: Ghar Soaps",
    "ok": true,
-   "found": 1
+   "found": 2
   },
   {
    "source": "YouTube: Ghar Soaps",
@@ -594,7 +596,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 12
+   "found": 14
   },
   {
    "source": "Logged posts",
