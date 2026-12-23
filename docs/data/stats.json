@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:24:35.734931+00:00",
+ "updated": "2026-12-23T08:59:41.109826+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -266,7 +266,7 @@
   "2026-12-07": {
    "Fiama": 2,
    "Dove": 19,
-   "Nivea": 1,
+   "Nivea": 2,
    "Pears": 2,
    "Palmolive": 0,
    "Chemist at Play": 0,
@@ -291,15 +291,15 @@
   },
   "2026-12-21": {
    "Fiama": 0,
-   "Dove": 7,
+   "Dove": 10,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 0,
    "Love Beauty and Planet": 0,
-   "Lux": 0,
+   "Lux": 1,
    "Santoor": 0,
-   "Mamaearth": 4,
+   "Mamaearth": 5,
    "Ghar Soaps": 0
   }
  },
@@ -322,7 +322,7 @@
   "Pears": {},
   "Palmolive": {},
   "Chemist at Play": {
-   "Pricing & Promo": 31,
+   "Pricing & Promo": 30,
    "Product": 28
   },
   "Love Beauty and Planet": {
@@ -370,7 +370,7 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 15
+   "found": 16
   },
   {
    "source": "Official: Fiama",
@@ -407,12 +407,12 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 4
+   "found": 5
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 54
+   "found": 53
   },
   {
    "source": "Official: Nivea",
@@ -480,7 +480,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 10
+   "found": 9
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -512,12 +512,12 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 1
+   "found": 2
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 41
+   "found": 40
   },
   {
    "source": "Official: Lux",
@@ -538,12 +538,12 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 22
+   "found": 21
   },
   {
    "source": "Official: Santoor",
    "ok": true,
-   "found": 2
+   "found": 1
   },
   {
    "source": "YouTube: Santoor",
@@ -554,17 +554,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 16
+   "found": 14
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 61
+   "found": 62
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 4
+   "found": 6
   },
   {
    "source": "YouTube: Mamaearth",
@@ -595,8 +595,8 @@
   },
   {
    "source": "News: Category",
-   "ok": true,
-   "found": 14
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Logged posts",
