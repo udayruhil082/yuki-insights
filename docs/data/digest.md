@@ -1,17 +1,14 @@
-# Yuki Insights weekly digest (16 Dec to 23 Dec 2026)
+# Yuki Insights weekly digest (17 Dec to 24 Dec 2026)
 
-**Mentions this week:** Mamaearth 14, Dove 11, Category 3, Nivea 2, Lux 2, Palmolive 1, Ghar Soaps 1, Fiama 1
+**Mentions this week:** Dove 14, Mamaearth 12, Category 2, Nivea 2, Lux 1, Palmolive 1, Ghar Soaps 1
 
-## Fiama (1 items)
-- [Berry-boosted shine with Fiama Blackcurrant & Bearberry Shower Gel! 💜](https://www.youtube.com/watch?v=cwtUI_XODJY) (YouTube)
-
-## Dove (11 items)
+## Dove (14 items)
+- [Curls are having their moment. But is the world finally ready to understand them? 👀](https://www.youtube.com/watch?v=41FIPX287RA) (YouTube)
+- [Call ASAP for curl's fav Dove Leave-In Serum.](https://www.youtube.com/watch?v=X4u-9cSAsro) (YouTube)
+- [For all their hobbies, adventures and endless play, we've got their curls covered. 🤍](https://www.youtube.com/watch?v=0JPzyrU9DYA) (YouTube)
 - [This is your sign to moisturise💙](https://www.youtube.com/watch?v=en_N4ARquvk) (YouTube)
 - [Dove turns 2027 fashion trends into fragrance-led personal care](https://news.google.com/rss/articles/CBMihAFBVV95cUxNQzhkQjUzdllsSHVPTnhfdDJtUmFXUFNPeHhGN1luRk50Q3NMR2dLdDNwT3RGVEluTlZaazRXVXRxdEROLUNkaUFCZlk3OWx4a21jMGZBLUdjSXJEUjhpUndqSFRSR2c3OUkwbUc3NGJyQ2docEtKSE9lWlN3UkR1TWRBQUk?oc=5) (Personal Care Insights)
 - [Turns out, it wasn't just curly girlies who wanted the trending haircuts.](https://www.youtube.com/watch?v=bvDk2-4P8k0) (YouTube)
-- [Dove Predicts 2027's Defining Trends with New Limited-Edition Capsule Collections, a Scent Wardrobe for Hair and Body](https://news.google.com/rss/articles/CBMigAJBVV95cUxQYVItNjB3NUJRaGVIWVlodmJXWVVEVUNSQ3c3dVB3M2lfRGVYc0hLVzNjUnBXTnBKVWxHSl9lclZMVzlUaW5WMDhUY0UyaWdCQjZBUU12bktGTW1MRnJVczVwMTRkLTVmc2o4QkYxSE8yVFo3dWo4dk9WanJvWUFub1hLSVdSWGhoSXBDdmdQRzhBajRHSGQwTkkyWmFid1luX2ZRWDlxTVROVkxQY2V0dV9jbHBCbGg3WkN4eC1leWY1dXd1akJFWHBmdUlobExRVFFMRUx6QVVGQVhiRmNSdHl3Tk5oNW9nR3VDd2JXaEdKNmUxWE5tdktaNVpFRTQy?oc=5) (PR Newswire)
-- [All those trending haircuts you loved but could never try because you had curls. 🤍](https://www.youtube.com/watch?v=Z8blSb3YHGE) (YouTube)
-- [A little self-talk. A lot of curl love. And absolutely no playing small. 💁‍♀️](https://www.youtube.com/watch?v=Ic_qvGSVw30) (YouTube)
 
 ## Nivea (2 items)
 - [NIVEA Soft Archives](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sUGxiZXh6WUpuc2FsTkpQZEN1d2VBRWg1S3BKQXBHQ1JBdk5zTWVFNEJWSDA2SVhXdFN1Z1A0MTZJc09icWlqODFUZ1Vfdk5hWXplZjVR?oc=5) (MediaNews4U)
@@ -20,11 +17,10 @@
 ## Palmolive (1 items)
 - [Colgate+palmolive+toothpaste](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTHVDMHBKUEpEUTA5VTdsOGpNNVRtWjA4a2tlSEZKZXdvd1RJUkR1UUVNNmtTdzYtMEhNWWVqTWpIcDIzSjVsNmllbGJWdG9jUm5tblN3THlyTVlEb0wxajdwdWRmRnVhSTAxcExtQjdJdlNkZ0diQjFGejhnU0kwbFpyWmtiOVNl?oc=5) (ET BrandEquity)
 
-## Lux (2 items)
+## Lux (1 items)
 - [Meghalaya CM inaugurates 'Living Meghalaya' lux…](https://news.google.com/rss/articles/CBMiywFBVV95cUxONmZMcFpVV1lpdXZmUE9FZG9mLXQtOWNIYTd0V1FPMTlabTRZQWFiVWpqQnZxRTNpYmJHdVZFZFZ3cEZ0WWdvalF6aDU5SEIyV2hNUkwwUVYzdVhRdFhNeFhKOFFXZW53Y0ozMzM5WHdBV2RSazRHUnBSRUlUV2N3TVlJODlaZGFoY3Ezd3doOHNuV1F5SExZVG9pTjdSanJDdEt6RG5YWS11NTIwMjlPR2F2ME5fWnpjenNBT0N4OC1weVdSb0J5YV9mTQ?oc=5) (United News of India)
-- [Lux — Company Profile, News & AI Insights](https://news.google.com/rss/articles/CBMia0FVX3lxTFA3M2xqS0FpcmNrcEhvQ2trak12YUVIdlJzbmZfckdXRXA3RnpQWnh1SDhLNUkzMWRjaWdxYTBhYm1xM2IzQUxkd2dNQkdabWl1TFdhb0lnMFZMRnJlT3JVZ19NU2NrTnJTSFhZ?oc=5) (Exchange4Media)
 
-## Mamaearth (14 items, 4 big moves)
+## Mamaearth (12 items, 4 big moves)
 - [New product listed: Mung Bean Pore Cleansing Foam Scrub with Mung Bean, AHA & BHA for Normal to Oily Skin - 100 g](https://mamaearth.in/products/mung-bean-pore-cleansing-foam-scrub-with-mung-bean-aha-bha-for-normal-to-oily-skin-100-g-copy-4) (Brand store) `Launch, Product`
 - [New product listed: Ubtan Moisturizing Body Wash with Turmeric & Saffron for Tan Removal - 250 ml + 25 ml Extra](https://mamaearth.in/products/ubtan-moisturizing-body-wash-with-turmeric-saffron-for-tan-removal-250-ml-25-ml-extra-copy) (Brand store) `Launch, Product`
 - [New product listed: Rice Water Moisturizing Body Wash with Rice Water & Hydrating Lily for Dewy Glass Skin - 250 ml + 25 ml](https://mamaearth.in/products/rice-water-moisturizing-body-wash-with-rice-water-hydrating-lily-for-dewy-glass-skin-250-ml-25-ml-copy) (Brand store) `Launch, Product`
