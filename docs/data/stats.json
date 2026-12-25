@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:11:00.941023+00:00",
+ "updated": "2026-12-25T09:21:41.441076+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -239,7 +239,7 @@
   },
   "2026-11-23": {
    "Fiama": 2,
-   "Dove": 1,
+   "Dove": 2,
    "Nivea": 16,
    "Pears": 2,
    "Palmolive": 0,
@@ -290,8 +290,8 @@
    "Ghar Soaps": 1
   },
   "2026-12-21": {
-   "Fiama": 0,
-   "Dove": 13,
+   "Fiama": 1,
+   "Dove": 15,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
@@ -299,7 +299,7 @@
    "Love Beauty and Planet": 0,
    "Lux": 1,
    "Santoor": 0,
-   "Mamaearth": 5,
+   "Mamaearth": 8,
    "Ghar Soaps": 0
   }
  },
@@ -386,17 +386,17 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 16
+   "found": 17
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 34
+   "found": 30
   },
   {
    "source": "Official: Dove",
    "ok": true,
-   "found": 11
+   "found": 10
   },
   {
    "source": "YouTube: Dove",
@@ -407,12 +407,12 @@
   {
    "source": "News: Nivea",
    "ok": true,
-   "found": 5
+   "found": 4
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 54
+   "found": 53
   },
   {
    "source": "Official: Nivea",
@@ -480,7 +480,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 8
+   "found": 9
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -517,7 +517,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 38
+   "found": 36
   },
   {
    "source": "Official: Lux",
@@ -538,7 +538,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 19
+   "found": 17
   },
   {
    "source": "Official: Santoor",
@@ -554,17 +554,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 15
+   "found": 16
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 61
+   "found": 46
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 6
+   "found": 5
   },
   {
    "source": "YouTube: Mamaearth",
@@ -574,8 +574,8 @@
   },
   {
    "source": "News: Ghar Soaps",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "source": "Trade press: Ghar Soaps",
@@ -595,8 +595,8 @@
   },
   {
    "source": "News: Category",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 15
   },
   {
    "source": "Logged posts",
