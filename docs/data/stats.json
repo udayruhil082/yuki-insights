@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:21:41.441076+00:00",
+ "updated": "2026-12-26T08:55:41.652710+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,7 +291,7 @@
   },
   "2026-12-21": {
    "Fiama": 1,
-   "Dove": 15,
+   "Dove": 18,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
@@ -306,7 +306,7 @@
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Campaign": 10,
+   "Campaign": 11,
    "Launch": 2,
    "Purpose": 4,
    "Partnership": 2,
@@ -386,12 +386,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 17
+   "found": 16
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 30
+   "found": 33
   },
   {
    "source": "Official: Dove",
@@ -412,12 +412,12 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 53
+   "found": 50
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 12
+   "found": 11
   },
   {
    "source": "YouTube: Nivea",
@@ -480,7 +480,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 9
+   "found": 8
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -521,8 +521,8 @@
   },
   {
    "source": "Official: Lux",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "YouTube: Lux",
@@ -538,7 +538,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 17
+   "found": 18
   },
   {
    "source": "Official: Santoor",
@@ -553,18 +553,18 @@
   },
   {
    "source": "News: Mamaearth",
-   "ok": true,
-   "found": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 46
+   "found": 53
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 5
+   "found": 2
   },
   {
    "source": "YouTube: Mamaearth",
@@ -596,7 +596,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 15
+   "found": 16
   },
   {
    "source": "Logged posts",
