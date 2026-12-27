@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:55:41.652710+00:00",
+ "updated": "2026-12-27T09:16:02.051922+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -286,20 +286,20 @@
    "Love Beauty and Planet": 0,
    "Lux": 4,
    "Santoor": 0,
-   "Mamaearth": 11,
+   "Mamaearth": 12,
    "Ghar Soaps": 1
   },
   "2026-12-21": {
    "Fiama": 1,
-   "Dove": 18,
+   "Dove": 19,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 0,
    "Love Beauty and Planet": 0,
-   "Lux": 1,
+   "Lux": 2,
    "Santoor": 0,
-   "Mamaearth": 8,
+   "Mamaearth": 9,
    "Ghar Soaps": 0
   }
  },
@@ -385,13 +385,13 @@
   },
   {
    "source": "News: Dove",
-   "ok": true,
-   "found": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Trade press: Dove",
-   "ok": true,
-   "found": 33
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Official: Dove",
@@ -406,18 +406,18 @@
   },
   {
    "source": "News: Nivea",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 50
+   "found": 51
   },
   {
    "source": "Official: Nivea",
-   "ok": true,
-   "found": 11
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "YouTube: Nivea",
@@ -433,12 +433,12 @@
   {
    "source": "Trade press: Pears",
    "ok": true,
-   "found": 7
+   "found": 8
   },
   {
    "source": "Official: Pears",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "YouTube: Pears",
@@ -512,17 +512,17 @@
   {
    "source": "News: Lux",
    "ok": true,
-   "found": 1
+   "found": 2
   },
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 36
+   "found": 32
   },
   {
    "source": "Official: Lux",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 1
   },
   {
    "source": "YouTube: Lux",
@@ -538,7 +538,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 18
+   "found": 19
   },
   {
    "source": "Official: Santoor",
@@ -553,13 +553,13 @@
   },
   {
    "source": "News: Mamaearth",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 14
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 53
+   "found": 55
   },
   {
    "source": "Official: Mamaearth",
@@ -596,7 +596,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 16
+   "found": 14
   },
   {
    "source": "Logged posts",
