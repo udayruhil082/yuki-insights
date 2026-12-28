@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:16:02.051922+00:00",
+ "updated": "2026-12-28T10:10:43.124959+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -132,7 +132,6 @@
   }
  ],
  "weeks": [
-  "2026-10-05",
   "2026-10-12",
   "2026-10-19",
   "2026-10-26",
@@ -143,22 +142,10 @@
   "2026-11-30",
   "2026-12-07",
   "2026-12-14",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-28"
  ],
  "share_of_voice": {
-  "2026-10-05": {
-   "Fiama": 3,
-   "Dove": 0,
-   "Nivea": 1,
-   "Pears": 0,
-   "Palmolive": 0,
-   "Chemist at Play": 1,
-   "Love Beauty and Planet": 0,
-   "Lux": 0,
-   "Santoor": 0,
-   "Mamaearth": 0,
-   "Ghar Soaps": 0
-  },
   "2026-10-12": {
    "Fiama": 2,
    "Dove": 1,
@@ -291,7 +278,7 @@
   },
   "2026-12-21": {
    "Fiama": 1,
-   "Dove": 19,
+   "Dove": 20,
    "Nivea": 2,
    "Pears": 0,
    "Palmolive": 0,
@@ -300,6 +287,19 @@
    "Lux": 2,
    "Santoor": 0,
    "Mamaearth": 9,
+   "Ghar Soaps": 0
+  },
+  "2026-12-28": {
+   "Fiama": 0,
+   "Dove": 1,
+   "Nivea": 0,
+   "Pears": 0,
+   "Palmolive": 0,
+   "Chemist at Play": 0,
+   "Love Beauty and Planet": 0,
+   "Lux": 0,
+   "Santoor": 0,
+   "Mamaearth": 1,
    "Ghar Soaps": 0
   }
  },
@@ -335,8 +335,8 @@
   },
   "Santoor": {},
   "Mamaearth": {
+   "Product": 12,
    "Launch": 6,
-   "Product": 11,
    "Pricing & Promo": 3
   },
   "Ghar Soaps": {
@@ -370,12 +370,12 @@
   {
    "source": "Trade press: Fiama",
    "ok": true,
-   "found": 14
+   "found": 15
   },
   {
    "source": "Official: Fiama",
    "ok": true,
-   "found": 4
+   "found": 5
   },
   {
    "source": "YouTube: Fiama",
@@ -385,13 +385,13 @@
   },
   {
    "source": "News: Dove",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 16
   },
   {
    "source": "Trade press: Dove",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 31
   },
   {
    "source": "Official: Dove",
@@ -406,18 +406,18 @@
   },
   {
    "source": "News: Nivea",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 4
   },
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 51
+   "found": 54
   },
   {
    "source": "Official: Nivea",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 11
   },
   {
    "source": "YouTube: Nivea",
@@ -437,8 +437,8 @@
   },
   {
    "source": "Official: Pears",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 0
   },
   {
    "source": "YouTube: Pears",
@@ -517,7 +517,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 32
+   "found": 31
   },
   {
    "source": "Official: Lux",
@@ -554,17 +554,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 14
+   "found": 12
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 55
+   "found": 61
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 2
+   "found": 3
   },
   {
    "source": "YouTube: Mamaearth",
@@ -585,7 +585,7 @@
   {
    "source": "Official: Ghar Soaps",
    "ok": true,
-   "found": 2
+   "found": 1
   },
   {
    "source": "YouTube: Ghar Soaps",
@@ -596,7 +596,7 @@
   {
    "source": "News: Category",
    "ok": true,
-   "found": 14
+   "found": 16
   },
   {
    "source": "Logged posts",
