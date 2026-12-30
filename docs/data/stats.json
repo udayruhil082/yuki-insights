@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:53:35.649910+00:00",
+ "updated": "2026-12-30T09:43:48.304661+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,29 +291,30 @@
   },
   "2026-12-28": {
    "Fiama": 0,
-   "Dove": 12,
-   "Nivea": 0,
+   "Dove": 25,
+   "Nivea": 4,
    "Pears": 0,
    "Palmolive": 0,
-   "Chemist at Play": 0,
-   "Love Beauty and Planet": 0,
+   "Chemist at Play": 1,
+   "Love Beauty and Planet": 1,
    "Lux": 0,
    "Santoor": 0,
-   "Mamaearth": 2,
+   "Mamaearth": 3,
    "Ghar Soaps": 0
   }
  },
  "tags_90d": {
   "Fiama": {},
   "Dove": {
-   "Sustainability": 10,
+   "Purpose": 5,
+   "Sustainability": 12,
    "Campaign": 11,
    "Launch": 2,
-   "Purpose": 4,
    "Partnership": 2,
    "Influencer": 2
   },
   "Nivea": {
+   "Business": 3,
    "Influencer": 1,
    "Pricing & Promo": 1,
    "Campaign": 4,
@@ -323,8 +324,8 @@
   "Pears": {},
   "Palmolive": {},
   "Chemist at Play": {
-   "Pricing & Promo": 30,
-   "Product": 28
+   "Pricing & Promo": 31,
+   "Product": 29
   },
   "Love Beauty and Planet": {
    "Sustainability": 19,
@@ -376,7 +377,7 @@
   {
    "source": "Official: Fiama",
    "ok": true,
-   "found": 5
+   "found": 4
   },
   {
    "source": "YouTube: Fiama",
@@ -413,7 +414,7 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 52
+   "found": 55
   },
   {
    "source": "Official: Nivea",
@@ -481,7 +482,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 8
+   "found": 7
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -518,7 +519,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 33
+   "found": 34
   },
   {
    "source": "Official: Lux",
@@ -539,7 +540,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 18
+   "found": 17
   },
   {
    "source": "Official: Santoor",
@@ -555,17 +556,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 11
+   "found": 20
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 59
+   "found": 62
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 4
+   "found": 2
   },
   {
    "source": "YouTube: Mamaearth",
