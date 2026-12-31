@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:43:48.304661+00:00",
+ "updated": "2026-12-31T09:44:54.980983+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,15 +291,15 @@
   },
   "2026-12-28": {
    "Fiama": 0,
-   "Dove": 25,
-   "Nivea": 4,
+   "Dove": 26,
+   "Nivea": 5,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 1,
    "Love Beauty and Planet": 1,
    "Lux": 0,
    "Santoor": 0,
-   "Mamaearth": 3,
+   "Mamaearth": 4,
    "Ghar Soaps": 0
   }
  },
@@ -388,7 +388,7 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 17
+   "found": 14
   },
   {
    "source": "Trade press: Dove",
@@ -414,7 +414,7 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 55
+   "found": 53
   },
   {
    "source": "Official: Nivea",
@@ -519,7 +519,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 34
+   "found": 35
   },
   {
    "source": "Official: Lux",
@@ -540,7 +540,7 @@
   {
    "source": "Trade press: Santoor",
    "ok": true,
-   "found": 17
+   "found": 18
   },
   {
    "source": "Official: Santoor",
@@ -556,17 +556,17 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 20
+   "found": 28
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 62
+   "found": 63
   },
   {
    "source": "Official: Mamaearth",
    "ok": true,
-   "found": 2
+   "found": 3
   },
   {
    "source": "YouTube: Mamaearth",
@@ -597,8 +597,8 @@
   },
   {
    "source": "News: Category",
-   "ok": true,
-   "found": 16
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Logged posts",
