@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:44:54.980983+00:00",
+ "updated": "2027-01-01T10:03:14.954414+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,15 +291,15 @@
   },
   "2026-12-28": {
    "Fiama": 0,
-   "Dove": 26,
+   "Dove": 28,
    "Nivea": 5,
    "Pears": 0,
    "Palmolive": 0,
    "Chemist at Play": 1,
    "Love Beauty and Planet": 1,
    "Lux": 0,
-   "Santoor": 0,
-   "Mamaearth": 4,
+   "Santoor": 5,
+   "Mamaearth": 5,
    "Ghar Soaps": 0
   }
  },
@@ -388,12 +388,12 @@
   {
    "source": "News: Dove",
    "ok": true,
-   "found": 14
+   "found": 15
   },
   {
    "source": "Trade press: Dove",
    "ok": true,
-   "found": 32
+   "found": 34
   },
   {
    "source": "Official: Dove",
@@ -414,12 +414,12 @@
   {
    "source": "Trade press: Nivea",
    "ok": true,
-   "found": 53
+   "found": 52
   },
   {
    "source": "Official: Nivea",
    "ok": true,
-   "found": 11
+   "found": 12
   },
   {
    "source": "YouTube: Nivea",
@@ -482,7 +482,7 @@
   {
    "source": "Official: Chemist at Play",
    "ok": true,
-   "found": 7
+   "found": 8
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -519,7 +519,7 @@
   {
    "source": "Trade press: Lux",
    "ok": true,
-   "found": 35
+   "found": 33
   },
   {
    "source": "Official: Lux",
@@ -556,12 +556,12 @@
   {
    "source": "News: Mamaearth",
    "ok": true,
-   "found": 28
+   "found": 30
   },
   {
    "source": "Trade press: Mamaearth",
    "ok": true,
-   "found": 63
+   "found": 64
   },
   {
    "source": "Official: Mamaearth",
@@ -597,8 +597,8 @@
   },
   {
    "source": "News: Category",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "found": 15
   },
   {
    "source": "Logged posts",
@@ -607,28 +607,28 @@
   },
   {
    "source": "Products: Fiama",
-   "ok": true,
-   "found": 73
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Dove",
-   "ok": true,
-   "found": 26
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Chemist at Play",
-   "ok": true,
-   "found": 31
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Love Beauty and Planet",
    "ok": false,
-   "error": "no matching products found"
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "Products: Mamaearth",
-   "ok": true,
-   "found": 65
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   }
  ]
 }
