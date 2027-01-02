@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:03:14.954414+00:00",
+ "updated": "2027-01-02T09:29:37.937787+00:00",
  "brands": [
   {
    "name": "Fiama",
@@ -291,7 +291,7 @@
   },
   "2026-12-28": {
    "Fiama": 0,
-   "Dove": 28,
+   "Dove": 30,
    "Nivea": 5,
    "Pears": 0,
    "Palmolive": 0,
@@ -366,18 +366,18 @@
  "run_log": [
   {
    "source": "News: Fiama",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Fiama",
-   "ok": true,
-   "found": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Fiama",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Fiama",
@@ -387,18 +387,18 @@
   },
   {
    "source": "News: Dove",
-   "ok": true,
-   "found": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Dove",
-   "ok": true,
-   "found": 34
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Dove",
-   "ok": true,
-   "found": 10
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Dove",
@@ -408,18 +408,18 @@
   },
   {
    "source": "News: Nivea",
-   "ok": true,
-   "found": 4
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Nivea",
-   "ok": true,
-   "found": 52
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Nivea",
-   "ok": true,
-   "found": 12
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Nivea",
@@ -429,18 +429,18 @@
   },
   {
    "source": "News: Pears",
-   "ok": true,
-   "found": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Pears",
-   "ok": true,
-   "found": 7
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Pears",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Pears",
@@ -450,18 +450,18 @@
   },
   {
    "source": "News: Palmolive",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Palmolive",
-   "ok": true,
-   "found": 2
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Palmolive",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Palmolive",
@@ -471,18 +471,18 @@
   },
   {
    "source": "News: Chemist at Play",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Chemist at Play",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Chemist at Play",
-   "ok": true,
-   "found": 8
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Chemist at Play",
@@ -492,18 +492,18 @@
   },
   {
    "source": "News: Love Beauty and Planet",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Love Beauty and Planet",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Love Beauty and Planet",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Love Beauty and Planet",
@@ -513,18 +513,18 @@
   },
   {
    "source": "News: Lux",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Lux",
-   "ok": true,
-   "found": 33
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Lux",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Lux",
@@ -534,18 +534,18 @@
   },
   {
    "source": "News: Santoor",
-   "ok": true,
-   "found": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Santoor",
-   "ok": true,
-   "found": 18
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Santoor",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Santoor",
@@ -555,18 +555,18 @@
   },
   {
    "source": "News: Mamaearth",
-   "ok": true,
-   "found": 30
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Mamaearth",
-   "ok": true,
-   "found": 64
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Mamaearth",
-   "ok": true,
-   "found": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Mamaearth",
@@ -576,18 +576,18 @@
   },
   {
    "source": "News: Ghar Soaps",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Trade press: Ghar Soaps",
-   "ok": true,
-   "found": 3
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Official: Ghar Soaps",
-   "ok": true,
-   "found": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "YouTube: Ghar Soaps",
@@ -597,8 +597,8 @@
   },
   {
    "source": "News: Category",
-   "ok": true,
-   "found": 15
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Logged posts",
@@ -607,28 +607,28 @@
   },
   {
    "source": "Products: Fiama",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 73
   },
   {
    "source": "Products: Dove",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 26
   },
   {
    "source": "Products: Chemist at Play",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 31
   },
   {
    "source": "Products: Love Beauty and Planet",
    "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "error": "no matching products found"
   },
   {
    "source": "Products: Mamaearth",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 65
   }
  ]
 }

@@ -1,14 +1,14 @@
-# Yuki Insights weekly digest (25 Dec to 01 Jan 2027)
+# Yuki Insights weekly digest (26 Dec to 02 Jan 2027)
 
-**Mentions this week:** Dove 33, Mamaearth 6, Santoor 5, Nivea 5, Category 3, Chemist at Play 1, Love Beauty and Planet 1
+**Mentions this week:** Dove 32, Mamaearth 6, Santoor 5, Nivea 5, Category 3, Chemist at Play 1, Love Beauty and Planet 1
 
-## Dove (33 items, 1 big moves)
-- [Dove enters face cleansing category with Derma Face+ Range, Launches ‘Sinkfluencing’ Campaign](https://news.google.com/rss/articles/CBMiugFBVV95cUxOU202MGRCOUR1VDMyN0lVcEhFYllqYUJPTmZtamVoUmhwMEtuSlJPVERBeDRCLWxkcmwzMHJmZ040QVQzUnQtMnU5dEliLXpsdzN0QnJLTjdwdUVoVkFKdXh1bDdwcW5NZERRcnlsMGxoTmZQMEd6eGM5eHdIMnB1Vk1heUhzUWlndURkRDRhUFY4SUF0V2JQcnFHWV9XS1FVczZTdk5nMUJBX2xrMW5kb2gwQmVWbTIyYVE?oc=5) (MediaNews4U) `Campaign`
+## Dove (32 items)
+- [You'd think this goes without saying, but here we are. 😉](https://www.youtube.com/watch?v=ZExr__XP6eQ) (YouTube)
+- [2027, we're ready for our best curl era yet.](https://www.youtube.com/watch?v=Vigz2wCUtKo) (YouTube)
 - [New year, same love for healthy hair. ✨​​](https://www.youtube.com/watch?v=3-bXVDaIE1k) (YouTube)
 - [Dove Beautiful Curls Mask is one of our favourites too!](https://www.youtube.com/watch?v=THyMGYrrnnw) (YouTube)
 - [Ending the year with a curly girl's wishlist. 🥹](https://www.youtube.com/watch?v=C0D1JFIjGJc) (YouTube)
 - [There are so many myths around curly hair that need busting.](https://www.youtube.com/watch?v=yDmPe5gm6iQ) (YouTube)
-- [Imagine becoming a mum and being told you should straighten your curls to make life easier.](https://www.youtube.com/watch?v=Bif0MVAdw-I) (YouTube)
 
 ## Nivea (5 items)
 - [Nivea+india+revenue+fy26](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1ZSYl9LYVRzRkUzRGF2MklhWkQxd3AxS0FETlJMSUdWekZ0MS1QZXNtaFAzdTBKQ1N6TDN1a1NqWldUZm51VFVYMm9LZ3pMR2RQdUpyOGpDNmVqV2VncnU1b3FMRkdRMXhUb29wVGdtQld1b0phalZDVlVVRjZVcnhnTQ?oc=5) (ET BrandEquity) `Business`
